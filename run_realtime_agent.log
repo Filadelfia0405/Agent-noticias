@@ -1,0 +1,1551 @@
+/Users/josesalcedo/Documents/Bot-agente-de-noticias/venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/josesalcedo/Documents/Bot-agente-de-noticias/venv/lib/python3.9/site-packages/google/auth/__init__.py:54: FutureWarning: You are using a Python version 3.9 past its end of life. Google will update google-auth with critical bug fixes on a best-effort basis, but not with any other fixes or features. Please upgrade your Python version, and then update google-auth.
+  warnings.warn(eol_message.format("3.9"), FutureWarning)
+/Users/josesalcedo/Documents/Bot-agente-de-noticias/venv/lib/python3.9/site-packages/google/oauth2/__init__.py:40: FutureWarning: You are using a Python version 3.9 past its end of life. Google will update google-auth with critical bug fixes on a best-effort basis, but not with any other fixes or features. Please upgrade your Python version, and then update google-auth.
+  warnings.warn(eol_message.format("3.9"), FutureWarning)
+============================================================
+  INICIANDO AGENTE AI DE NOTICIAS EN TIEMPO REAL
+============================================================
+El bot escaneará las fuentes cada 5 minutos.
+El detector de tendencias masivas está desactivado.
+Las noticias se publicarán individualmente apenas sean detectadas.
+============================================================
+
+[2026-03-08 16:01:19] Iniciando escaneo en tiempo real de fuentes de noticias...
+Buscando noticias (DEPORTES) en: https://news.google.com/rss/search?q=Deportes&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (DEPORTES) en: https://news.google.com/rss/headlines/section/topic/SPORTS?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 163 artículos nuevos encontrados para DEPORTES
+Buscando noticias (ECONOMÍA) en: https://news.google.com/rss/search?q=Economia+Negocios&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (ECONOMÍA) en: https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 108 artículos nuevos encontrados para ECONOMÍA
+Buscando noticias (ENTRETENIMIENTO) en: https://news.google.com/rss/search?q=Entretenimiento+Espectaculos&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (ENTRETENIMIENTO) en: https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 126 artículos nuevos encontrados para ENTRETENIMIENTO
+Buscando noticias (POLÍTICA) en: https://news.google.com/rss/search?q=Politica&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (POLÍTICA) en: https://news.google.com/rss/search?q=Politica+Republica+Dominicana&hl=es-419&gl=DO&ceid=DO:es-419
+  -> 197 artículos nuevos encontrados para POLÍTICA
+Buscando noticias (SALUD) en: https://news.google.com/rss/search?q=Salud+Medicina&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (SALUD) en: https://news.google.com/rss/headlines/section/topic/HEALTH?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 102 artículos nuevos encontrados para SALUD
+Buscando noticias (TECNOLOGÍA) en: https://news.google.com/rss/search?q=Tecnologia&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (TECNOLOGÍA) en: https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 166 artículos nuevos encontrados para TECNOLOGÍA
+Buscando noticias (NACIONALES) en: https://www.diariolibre.com/rss/actualidad.xml
+Buscando noticias (NACIONALES) en: https://noticiassin.com/feed/
+Buscando noticias (NACIONALES) en: https://remolacha.net/feed/
+Buscando noticias (NACIONALES) en: https://deultimominuto.net/feed/
+  -> 98 artículos nuevos encontrados para NACIONALES
+Buscando noticias (INTERNACIONALES) en: https://news.google.com/rss/headlines/section/topic/WORLD?hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (INTERNACIONALES) en: https://news.google.com/rss?hl=es-419&gl=US&ceid=US:es-419
+  -> 74 artículos nuevos encontrados para INTERNACIONALES
+Total de noticias obtenidas en todas las categorías: 1034
+Encontradas 1034 noticias nuevas en total.
+
+--- Procesando nueva alerta (DEPORTES) ---
+Titular: Convocatoria del Barcelona para enfrentar al Newcastle en la Champions League: la gran novedad en la lista de Flick - DIEZ.HN
+Fuente: DIEZ.HN
+
+Generando artículo en tiempo real para: Convocatoria del Barcelona para enfrentar al Newcastle en la Champions League: la gran novedad en la lista de Flick - DIEZ.HN (DEPORTES)
+-> Buscando imagen original...
+URL decodificada: https://www.diez.hn/champions-league/barcelona-convocatoria-newcastle-champions-...
+Buscando imagen real en: https://www.diez.hn/champions-league/barcelona-convocatoria-...
+Encontrada imagen en la fuente: https://www.diez.hn/binrepository/1200x800/0c0/1200d630/none...
+Imagen original guardada exitosamente en data/articles/realtime_convocatoria_del_barcelona_para_enfrentar_al_newca.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 539
+Post 'Barcelona Anuncia Convocatoria Clave para Duelo de Champions League contra Newcastle' publicado con éxito. ID: 540
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (ECONOMÍA) ---
+Titular: Exportación de talento paraguayo: el motor invisible de la economía - ABC Color
+Fuente: ABC Color
+
+Generando artículo en tiempo real para: Exportación de talento paraguayo: el motor invisible de la economía - ABC Color (ECONOMÍA)
+-> Buscando imagen original...
+URL decodificada: https://www.abc.com.py/negocios/2026/01/28/exportacion-de-talento-paraguayo-el-m...
+Buscando imagen real en: https://www.abc.com.py/negocios/2026/01/28/exportacion-de-ta...
+Encontrada imagen en la fuente: https://www.abc.com.py/resizer/v2/XYYST6PZSZC2REUQL2COELUZKQ...
+Imagen original guardada exitosamente en data/articles/realtime_exportaci_n_de_talento_paraguayo__el_motor_invisib.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 542
+Post 'Exportación de Talento Paraguayo: Pilar Estratégico del Desarrollo Económico' publicado con éxito. ID: 543
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (ENTRETENIMIENTO) ---
+Titular: Bad Bunny rompe el récord del espectáculo del medio tiempo del Super Bowl más reproducido en la historia - EL PAÍS
+Fuente: EL PAÍS
+
+Generando artículo en tiempo real para: Bad Bunny rompe el récord del espectáculo del medio tiempo del Super Bowl más reproducido en la historia - EL PAÍS (ENTRETENIMIENTO)
+-> Buscando imagen original...
+URL decodificada: https://elpais.com/us/entretenimiento/2026-03-03/bad-bunny-rompe-el-record-del-e...
+Buscando imagen real en: https://elpais.com/us/entretenimiento/2026-03-03/bad-bunny-r...
+Encontrada imagen en la fuente: https://imagenes.elpais.com/resizer/v2/2WQP2NJLUJHZLL6WTAOCG...
+Imagen original guardada exitosamente en data/articles/realtime_bad_bunny_rompe_el_r_cord_del_espect_culo_del_medi.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 545
+Post 'BadBunnySuperBowlRécord: Show de Medio Tiempo Alcanza Cifras Históricas de Reproducción' publicado con éxito. ID: 546
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (POLÍTICA) ---
+Titular: Juez bloquea política de Trump que excluye a niños migrantes del programa escolar Head Start - Telemundo Dallas
+Fuente: Telemundo Dallas
+
+Generando artículo en tiempo real para: Juez bloquea política de Trump que excluye a niños migrantes del programa escolar Head Start - Telemundo Dallas (POLÍTICA)
+-> Buscando imagen original...
+URL decodificada: https://www.telemundodallas.com/noticias/eeuu/juez-bloqueo-politica-trump-ninos-...
+Buscando imagen real en: https://www.telemundodallas.com/noticias/eeuu/juez-bloqueo-p...
+Encontrada imagen en la fuente: https://media.telemundodallas.com/2025/09/trump-11-septiembr...
+Imagen original guardada exitosamente en data/articles/realtime_juez_bloquea_pol_tica_de_trump_que_excluye_a_ni_os.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 548
+Post 'Juez Federal Bloquea Política de Trump que Afectaba a Niños Migrantes en Head Start' publicado con éxito. ID: 549
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (SALUD) ---
+Titular: Nueva alianza de TecSalud promueve medicina integrativa y longevidad - Tecnológico de Monterrey
+Fuente: Tecnológico de Monterrey
+
+Generando artículo en tiempo real para: Nueva alianza de TecSalud promueve medicina integrativa y longevidad - Tecnológico de Monterrey (SALUD)
+-> Buscando imagen original...
+URL decodificada: https://conecta.tec.mx/es/noticias/nacional/salud/nueva-alianza-de-tecsalud-prom...
+Buscando imagen real en: https://conecta.tec.mx/es/noticias/nacional/salud/nueva-alia...
+Encontrada imagen en la fuente: https://conecta.tec.mx/sites/default/files/styles/share/publ...
+Imagen original guardada exitosamente en data/articles/realtime_nueva_alianza_de_tecsalud_promueve_medicina_integr.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 551
+Post 'TecSalud Impulsa el Futuro de la Salud con Alianza en Medicina Integrativa y Longevidad' publicado con éxito. ID: 552
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (TECNOLOGÍA) ---
+Titular: Talasur invierte 20 M€ en innovación y tecnología y duplicará su plantilla actual de 250 a 500 empleados - Murciadiario
+Fuente: Murciadiario
+
+Generando artículo en tiempo real para: Talasur invierte 20 M€ en innovación y tecnología y duplicará su plantilla actual de 250 a 500 empleados - Murciadiario (TECNOLOGÍA)
+-> Buscando imagen original...
+URL decodificada: https://www.murciadiario.com/articulo/empresas/talasur-invierte-20-millones-euro...
+Buscando imagen real en: https://www.murciadiario.com/articulo/empresas/talasur-invie...
+Encontrada imagen en la fuente: https://www.murciadiario.com/media/murciadiario/images/2026/...
+Imagen original guardada exitosamente en data/articles/realtime_talasur_invierte_20_m__en_innovaci_n_y_tecnolog_a_.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 554
+Post 'Talasur Impulsa la Innovación y Tecnología con Inversión de 20 M€ y Creación de 250 Empleos' publicado con éxito. ID: 555
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (NACIONALES) ---
+Titular: “Perdí a mis dos hermanas y con ellas también a mis padres”, dice víctima tras revivir el dolor de la tragedia del Jet Set
+Fuente: Noticias SIN
+
+Generando artículo en tiempo real para: “Perdí a mis dos hermanas y con ellas también a mis padres”, dice víctima tras revivir el dolor de la tragedia del Jet Set (NACIONALES)
+-> Buscando imagen original...
+Buscando imagen real en: https://noticiassin.com/pais/nacional/2026/03/08/tragedia-je...
+Encontrada imagen en la fuente: https://multimedia.noticiassin.com/wp-content/uploads/2026/0...
+Imagen original guardada exitosamente en data/articles/realtime__perd__a_mis_dos_hermanas_y_con_ellas_tambi_n_a_mi.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 557
+Post 'Tragedia del Jet Set: Impactante Testimonio Revive el Dolor de una Familia Destrozada' publicado con éxito. ID: 558
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (INTERNACIONALES) ---
+Titular: Análisis de entorno: Sin electricidad no hay petróleo y sin petróleo no hay PIB - El Nacional
+Fuente: El Nacional
+
+Generando artículo en tiempo real para: Análisis de entorno: Sin electricidad no hay petróleo y sin petróleo no hay PIB - El Nacional (INTERNACIONALES)
+-> Buscando imagen original...
+URL decodificada: https://www.elnacional.com/2026/03/analisis-de-entorno-sin-electricidad-no-hay-p...
+Buscando imagen real en: https://www.elnacional.com/2026/03/analisis-de-entorno-sin-e...
+Encontrada imagen en la fuente: https://elnacional-uploads.nyc3.digitaloceanspaces.com/wp-co...
+Imagen original guardada exitosamente en data/articles/realtime_an_lisis_de_entorno__sin_electricidad_no_hay_petr_.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 560
+Post 'Interconexión Energética y Económica: La Indisoluble Relación entre Electricidad, Petróleo y PIB' publicado con éxito. ID: 561
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+Ciclo en tiempo real completado.
+Artículos publicados exitosamente: 8
+URLs cacheadas en memoria: 27 (+8 nuevas descartadas/procesadas)
+
+Esperando 5 minutos para el próximo escaneo...
+
+[2026-03-08 16:09:28] Iniciando escaneo en tiempo real de fuentes de noticias...
+Buscando noticias (DEPORTES) en: https://news.google.com/rss/search?q=Deportes&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (DEPORTES) en: https://news.google.com/rss/headlines/section/topic/SPORTS?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 160 artículos nuevos encontrados para DEPORTES
+Buscando noticias (ECONOMÍA) en: https://news.google.com/rss/search?q=Economia+Negocios&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (ECONOMÍA) en: https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 109 artículos nuevos encontrados para ECONOMÍA
+Buscando noticias (ENTRETENIMIENTO) en: https://news.google.com/rss/search?q=Entretenimiento+Espectaculos&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (ENTRETENIMIENTO) en: https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 125 artículos nuevos encontrados para ENTRETENIMIENTO
+Buscando noticias (POLÍTICA) en: https://news.google.com/rss/search?q=Politica&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (POLÍTICA) en: https://news.google.com/rss/search?q=Politica+Republica+Dominicana&hl=es-419&gl=DO&ceid=DO:es-419
+  -> 196 artículos nuevos encontrados para POLÍTICA
+Buscando noticias (SALUD) en: https://news.google.com/rss/search?q=Salud+Medicina&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (SALUD) en: https://news.google.com/rss/headlines/section/topic/HEALTH?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 101 artículos nuevos encontrados para SALUD
+Buscando noticias (TECNOLOGÍA) en: https://news.google.com/rss/search?q=Tecnologia&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (TECNOLOGÍA) en: https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 163 artículos nuevos encontrados para TECNOLOGÍA
+Buscando noticias (NACIONALES) en: https://www.diariolibre.com/rss/actualidad.xml
+Buscando noticias (NACIONALES) en: https://noticiassin.com/feed/
+Buscando noticias (NACIONALES) en: https://remolacha.net/feed/
+Buscando noticias (NACIONALES) en: https://deultimominuto.net/feed/
+  -> 97 artículos nuevos encontrados para NACIONALES
+Buscando noticias (INTERNACIONALES) en: https://news.google.com/rss/headlines/section/topic/WORLD?hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (INTERNACIONALES) en: https://news.google.com/rss?hl=es-419&gl=US&ceid=US:es-419
+  -> 74 artículos nuevos encontrados para INTERNACIONALES
+Total de noticias obtenidas en todas las categorías: 1025
+Encontradas 1025 noticias nuevas en total.
+
+--- Procesando nueva alerta (DEPORTES) ---
+Titular: Video | Camilo Vargas se alista para la Selección Colombia: ataja penalti con Atlas con gran volada, aunque su equipo perdió - ELTIEMPO.com
+Fuente: ELTIEMPO.com
+
+Generando artículo en tiempo real para: Video | Camilo Vargas se alista para la Selección Colombia: ataja penalti con Atlas con gran volada, aunque su equipo perdió - ELTIEMPO.com (DEPORTES)
+-> Buscando imagen original...
+URL decodificada: https://www.eltiempo.com/deportes/futbol-internacional/video-camilo-vargas-se-al...
+Buscando imagen real en: https://www.eltiempo.com/deportes/futbol-internacional/video...
+Encontrada imagen en la fuente: https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/u...
+Imagen original guardada exitosamente en data/articles/realtime_video___camilo_vargas_se_alista_para_la_selecci_n_.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 563
+Post 'Camilo Vargas Impresiona con Espectacular Atajada Previo a la Convocatoria de Selección Colombia' publicado con éxito. ID: 564
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (ECONOMÍA) ---
+Titular: Foro Economía y Negocios | La fórmula de Nuevo León para atraer capital global - Forbes México
+Fuente: Forbes México
+
+Generando artículo en tiempo real para: Foro Economía y Negocios | La fórmula de Nuevo León para atraer capital global - Forbes México (ECONOMÍA)
+-> Buscando imagen original...
+URL decodificada: https://forbes.com.mx/foro-economia-y-negocios-la-formula-de-nuevo-leon-para-atr...
+Buscando imagen real en: https://forbes.com.mx/foro-economia-y-negocios-la-formula-de...
+Encontrada imagen en la fuente: https://cdn.forbes.com.mx/2026/03/Samuel-García-Nuevo-León...
+Imagen original guardada exitosamente en data/articles/realtime_foro_econom_a_y_negocios___la_f_rmula_de_nuevo_le_.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 566
+Post 'Nuevo León: Estrategias Clave para la Atracción de Capital Global y Expansión Económica' publicado con éxito. ID: 567
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (ENTRETENIMIENTO) ---
+Titular: Regresa el espectáculo Glow-N-Fire de Hot Wheels Monster Trucks Live - NotiCel
+Fuente: NotiCel
+
+Generando artículo en tiempo real para: Regresa el espectáculo Glow-N-Fire de Hot Wheels Monster Trucks Live - NotiCel (ENTRETENIMIENTO)
+-> Buscando imagen original...
+URL decodificada: https://noticel.com/entretenimiento/20260307/regresa-el-espectaculo-glow-n-fire-...
+Buscando imagen real en: https://noticel.com/entretenimiento/20260307/regresa-el-espe...
+Encontrada imagen en la fuente: https://cdn.noticel.com/2026/02/23173501/Screenshot-2026-02-...
+Imagen original guardada exitosamente en data/articles/realtime_regresa_el_espect_culo_glow-n-fire_de_hot_wheels_m.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 569
+Post 'Regreso Espectacular: Hot Wheels Monster Trucks Live Vuelve con su Show Glow-N-Fire' publicado con éxito. ID: 570
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (POLÍTICA) ---
+Titular: República Dominicana avanza en la evaluación de políticas públicas en base a evidencias - Unicef
+Fuente: Unicef
+
+Generando artículo en tiempo real para: República Dominicana avanza en la evaluación de políticas públicas en base a evidencias - Unicef (POLÍTICA)
+-> Buscando imagen original...
+URL decodificada: https://www.unicef.org/dominicanrepublic/comunicados-prensa/republica-dominicana...
+Buscando imagen real en: https://www.unicef.org/dominicanrepublic/comunicados-prensa/...
+-> Omitido: No se pudo extraer la imagen original de la fuente. No se permiten posts sin foto.
+
+--- Procesando nueva alerta (POLÍTICA) ---
+Titular: OPINIÓN: Inestabilidad política haitiana impactará República Dominicana - Los Angeles Times
+Fuente: Los Angeles Times
+
+Generando artículo en tiempo real para: OPINIÓN: Inestabilidad política haitiana impactará República Dominicana - Los Angeles Times (POLÍTICA)
+-> Buscando imagen original...
+URL decodificada: https://www.latimes.com/espanol/politica/articulo/2021-07-08/asesinato-president...
+Buscando imagen real en: https://www.latimes.com/espanol/politica/articulo/2021-07-08...
+Encontrada imagen en la fuente: https://ca-times.brightspotcdn.com/dims4/default/5ad5fc7/214...
+Imagen original guardada exitosamente en data/articles/realtime_opini_n__inestabilidad_pol_tica_haitiana_impactar_.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 572
+Post 'Inestabilidad Política en Haití: Proyecciones de Impacto en República Dominicana' publicado con éxito. ID: 573
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (SALUD) ---
+Titular: Llevamos décadas sin entender por qué el dolor crónico castiga más a las mujeres. Al fin tenemos la... - Xataka
+Fuente: Xataka
+
+Generando artículo en tiempo real para: Llevamos décadas sin entender por qué el dolor crónico castiga más a las mujeres. Al fin tenemos la... - Xataka (SALUD)
+-> Buscando imagen original...
+URL decodificada: https://www.xataka.com/medicina-y-salud/fin-sabemos-que-dolor-dura-mujeres-culpa...
+Buscando imagen real en: https://www.xataka.com/medicina-y-salud/fin-sabemos-que-dolo...
+Encontrada imagen en la fuente: https://i.blogs.es/1b5874/photo-1709316054671-6fc7e73c662f/8...
+Imagen original guardada exitosamente en data/articles/realtime_llevamos_d_cadas_sin_entender_por_qu__el_dolor_cr_.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 575
+Post 'Desvelando el Misterio del Dolor Crónico: Nuevas Claves en su Mayor Impacto en Mujeres' publicado con éxito. ID: 576
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (TECNOLOGÍA) ---
+Titular: Paz y Bukele conversan sobre seguridad, tecnología, innovación y producción - eju.tv
+Fuente: eju.tv
+
+Generando artículo en tiempo real para: Paz y Bukele conversan sobre seguridad, tecnología, innovación y producción - eju.tv (TECNOLOGÍA)
+-> Buscando imagen original...
+URL decodificada: https://eju.tv/2026/03/paz-y-bukele-conversan-sobre-seguridad-tecnologia-innovac...
+Buscando imagen real en: https://eju.tv/2026/03/paz-y-bukele-conversan-sobre-segurida...
+Encontrada imagen en la fuente: https://eju.tv/wp-content/uploads/2026/03/FB_IMG_17729181668...
+Imagen original guardada exitosamente en data/articles/realtime_paz_y_bukele_conversan_sobre_seguridad__tecnolog_a.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 578
+Post 'Colaboración Bilateral: Líderes Paz y Bukele Abordan Seguridad, Tecnología e Impulso Productivo' publicado con éxito. ID: 579
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (NACIONALES) ---
+Titular: Yayo Sanz Lovatón anuncia ofensiva nacional contra el comercio ilícito
+Fuente: Noticias SIN
+
+Generando artículo en tiempo real para: Yayo Sanz Lovatón anuncia ofensiva nacional contra el comercio ilícito (NACIONALES)
+-> Omitido: La IA detectó que es un tema duplicado en el historial reciente.
+
+--- Procesando nueva alerta (NACIONALES) ---
+Titular: Broma sale mal y se cobra la vida de un profesor
+Fuente: Remolacha
+
+Generando artículo en tiempo real para: Broma sale mal y se cobra la vida de un profesor (NACIONALES)
+-> Buscando imagen original...
+Buscando imagen real en: https://remolacha.net/2026/03/jason-hughes/...
+Encontrada imagen en la fuente: https://remolacha.net/wp-content/uploads/2026/03/Jason-Hughe...
+Imagen original guardada exitosamente en data/articles/realtime_broma_sale_mal_y_se_cobra_la_vida_de_un_profesor.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 581
+Post 'Trágica Muerte de Profesor Tras Broma Fallida Desata Conmoción Nacional' publicado con éxito. ID: 582
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (INTERNACIONALES) ---
+Titular: El nuevo presidente de Bolivia encamina al país hacia EE. UU. - The New York Times
+Fuente: The New York Times
+
+Generando artículo en tiempo real para: El nuevo presidente de Bolivia encamina al país hacia EE. UU. - The New York Times (INTERNACIONALES)
+-> Buscando imagen original...
+URL decodificada: https://www.nytimes.com/es/2026/03/07/espanol/america-latina/bolivia-presidente-...
+Buscando imagen real en: https://www.nytimes.com/es/2026/03/07/espanol/america-latina...
+-> Omitido: No se pudo extraer la imagen original de la fuente. No se permiten posts sin foto.
+
+--- Procesando nueva alerta (INTERNACIONALES) ---
+Titular: Visa a Estados Unidos: conozca por qué pueden rechazarla según la nueva normativa - El Nacional
+Fuente: El Nacional
+
+Generando artículo en tiempo real para: Visa a Estados Unidos: conozca por qué pueden rechazarla según la nueva normativa - El Nacional (INTERNACIONALES)
+-> Buscando imagen original...
+URL decodificada: https://www.elnacional.com/2026/03/visa-estados-unidos-conozca-por-que-pueden-re...
+Buscando imagen real en: https://www.elnacional.com/2026/03/visa-estados-unidos-conoz...
+Encontrada imagen en la fuente: https://elnacional-uploads.nyc3.digitaloceanspaces.com/wp-co...
+Imagen original guardada exitosamente en data/articles/realtime_visa_a_estados_unidos__conozca_por_qu__pueden_rech.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 598
+Post 'Rechazo de Visado a EE. UU.: Claves para Entender la Nueva Normativa y Evitar Negaciones' publicado con éxito. ID: 600
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+Ciclo en tiempo real completado.
+Artículos publicados exitosamente: 8
+URLs cacheadas en memoria: 38 (+11 nuevas descartadas/procesadas)
+
+Esperando 5 minutos para el próximo escaneo...
+
+[2026-03-08 16:18:13] Iniciando escaneo en tiempo real de fuentes de noticias...
+Buscando noticias (DEPORTES) en: https://news.google.com/rss/search?q=Deportes&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (DEPORTES) en: https://news.google.com/rss/headlines/section/topic/SPORTS?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 159 artículos nuevos encontrados para DEPORTES
+Buscando noticias (ECONOMÍA) en: https://news.google.com/rss/search?q=Economia+Negocios&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (ECONOMÍA) en: https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 105 artículos nuevos encontrados para ECONOMÍA
+Buscando noticias (ENTRETENIMIENTO) en: https://news.google.com/rss/search?q=Entretenimiento+Espectaculos&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (ENTRETENIMIENTO) en: https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 124 artículos nuevos encontrados para ENTRETENIMIENTO
+Buscando noticias (POLÍTICA) en: https://news.google.com/rss/search?q=Politica&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (POLÍTICA) en: https://news.google.com/rss/search?q=Politica+Republica+Dominicana&hl=es-419&gl=DO&ceid=DO:es-419
+  -> 194 artículos nuevos encontrados para POLÍTICA
+Buscando noticias (SALUD) en: https://news.google.com/rss/search?q=Salud+Medicina&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (SALUD) en: https://news.google.com/rss/headlines/section/topic/HEALTH?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 100 artículos nuevos encontrados para SALUD
+Buscando noticias (TECNOLOGÍA) en: https://news.google.com/rss/search?q=Tecnologia&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (TECNOLOGÍA) en: https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 163 artículos nuevos encontrados para TECNOLOGÍA
+Buscando noticias (NACIONALES) en: https://www.diariolibre.com/rss/actualidad.xml
+Buscando noticias (NACIONALES) en: https://noticiassin.com/feed/
+Buscando noticias (NACIONALES) en: https://remolacha.net/feed/
+Buscando noticias (NACIONALES) en: https://deultimominuto.net/feed/
+  -> 95 artículos nuevos encontrados para NACIONALES
+Buscando noticias (INTERNACIONALES) en: https://news.google.com/rss/headlines/section/topic/WORLD?hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (INTERNACIONALES) en: https://news.google.com/rss?hl=es-419&gl=US&ceid=US:es-419
+  -> 68 artículos nuevos encontrados para INTERNACIONALES
+Total de noticias obtenidas en todas las categorías: 1008
+Encontradas 1008 noticias nuevas en total.
+
+--- Procesando nueva alerta (DEPORTES) ---
+Titular: EN VIVO | Aurora vs Xelajú MC por la jornada 12 del Torneo Clausura 2026 - Prensa Libre
+Fuente: Prensa Libre
+
+Generando artículo en tiempo real para: EN VIVO | Aurora vs Xelajú MC por la jornada 12 del Torneo Clausura 2026 - Prensa Libre (DEPORTES)
+-> Buscando imagen original...
+URL decodificada: https://www.prensalibre.com/deportes/futbol-nacional/en-vivo-aurora-vs-xelaju-mc...
+Buscando imagen real en: https://www.prensalibre.com/deportes/futbol-nacional/en-vivo...
+Encontrada imagen en la fuente: https://www.prensalibre.com/wp-content/uploads/2026/03/hoasd...
+Imagen original guardada exitosamente en data/articles/realtime_en_vivo___aurora_vs_xelaj__mc_por_la_jornada_12_de.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 602
+Post 'Aurora vs Xelajú MC: Duelo Clave en la Jornada 12 del Torneo Clausura 2026' publicado con éxito. ID: 603
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (ECONOMÍA) ---
+Titular: Bogotá crea nuevo clúster de economía plateada para impulsar negocios y aprovechar envejecimiento de la población - Portafolio.co
+Fuente: Portafolio.co
+
+Generando artículo en tiempo real para: Bogotá crea nuevo clúster de economía plateada para impulsar negocios y aprovechar envejecimiento de la población - Portafolio.co (ECONOMÍA)
+-> Buscando imagen original...
+URL decodificada: https://www.portafolio.co/negocios/empresas/bogota-le-apuesta-a-la-economia-plat...
+Buscando imagen real en: https://www.portafolio.co/negocios/empresas/bogota-le-apuest...
+Encontrada imagen en la fuente: https://imagenes.portafolio.co/files/og_thumbnail/uploads/20...
+Imagen original guardada exitosamente en data/articles/realtime_bogot__crea_nuevo_cl_ster_de_econom_a_plateada_par.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 605
+Post 'Bogotá Impulsa la Economía Plateada con Nuevo Clúster para Capitalizar el Envejecimiento Poblacional' publicado con éxito. ID: 606
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (ENTRETENIMIENTO) ---
+Titular: El Coliseo de Puerto Rico celebra 20 años como recinto vital de la isla - Billboard
+Fuente: Billboard
+
+Generando artículo en tiempo real para: El Coliseo de Puerto Rico celebra 20 años como recinto vital de la isla - Billboard (ENTRETENIMIENTO)
+-> Buscando imagen original...
+URL decodificada: https://www.billboard.com/espanol/cultura-entretenimiento/coliseo-de-puerto-rico...
+Buscando imagen real en: https://www.billboard.com/espanol/cultura-entretenimiento/co...
+Encontrada imagen en la fuente: https://www.billboard.com/wp-content/uploads/2024/06/players...
+Imagen original guardada exitosamente en data/articles/realtime_el_coliseo_de_puerto_rico_celebra_20_a_os_como_rec.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 608
+Post 'Coliseo de Puerto Rico: Dos Décadas Forjando Historia en el Entretenimiento y la Cultura' publicado con éxito. ID: 609
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (POLÍTICA) ---
+Titular: Aumenta apoyo al autoritarismo y censura política en RD, según Informe Estado de la Región - Diario Libre
+Fuente: Diario Libre
+
+Generando artículo en tiempo real para: Aumenta apoyo al autoritarismo y censura política en RD, según Informe Estado de la Región - Diario Libre (POLÍTICA)
+-> Buscando imagen original...
+URL decodificada: https://www.diariolibre.com/politica/general/2025/04/01/informe-estado-de-la-reg...
+Buscando imagen real en: https://www.diariolibre.com/politica/general/2025/04/01/info...
+Encontrada imagen en la fuente: https://resources.diariolibre.com/images/2025/03/31/dsc9478-...
+Imagen original guardada exitosamente en data/articles/realtime_aumenta_apoyo_al_autoritarismo_y_censura_pol_tica_.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 611
+Post 'República Dominicana: Informe Revela Preocupante Aumento de Apoyo al Autoritarismo y la Censura Política' publicado con éxito. ID: 612
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (SALUD) ---
+Titular: ¿Cuáles son los primeros síntomas del hígado graso? Expertos explican y dicen qué alimentos se deben evitar - El Nacional
+Fuente: El Nacional
+
+Generando artículo en tiempo real para: ¿Cuáles son los primeros síntomas del hígado graso? Expertos explican y dicen qué alimentos se deben evitar - El Nacional (SALUD)
+-> Buscando imagen original...
+URL decodificada: https://www.elnacional.com/2026/03/cuales-son-los-primeros-sintomas-del-higado-g...
+Buscando imagen real en: https://www.elnacional.com/2026/03/cuales-son-los-primeros-s...
+Encontrada imagen en la fuente: https://elnacional-uploads.nyc3.digitaloceanspaces.com/wp-co...
+Imagen original guardada exitosamente en data/articles/realtime__cu_les_son_los_primeros_s_ntomas_del_h_gado_graso.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 614
+Post 'HígadoGraso: Síntomas Tempranos, Prevención y Alimentos a Evitar' publicado con éxito. ID: 615
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (TECNOLOGÍA) ---
+Titular: Los cinco mejores accesorios MagSafe para estrenar con tu iPhone 17e: hay fundas, carteras, cargadores inalámbricos y más - Applesfera
+Fuente: Applesfera
+
+Generando artículo en tiempo real para: Los cinco mejores accesorios MagSafe para estrenar con tu iPhone 17e: hay fundas, carteras, cargadores inalámbricos y más - Applesfera (TECNOLOGÍA)
+-> Buscando imagen original...
+URL decodificada: https://www.applesfera.com/seleccion/cinco-mejores-accesorios-magsafe-para-estre...
+Buscando imagen real en: https://www.applesfera.com/seleccion/cinco-mejores-accesorio...
+Encontrada imagen en la fuente: https://i.blogs.es/307a7b/1200_800---2026-03-06t180257.922/8...
+Imagen original guardada exitosamente en data/articles/realtime_los_cinco_mejores_accesorios_magsafe_para_estrenar.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 617
+Post 'Mejores Accesorios MagSafe para iPhone 17e: Fundas, Carteras y Carga Inalámbrica' publicado con éxito. ID: 618
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (NACIONALES) ---
+Titular: Clásico Mundial: RD va contra Países Bajos este domingo
+Fuente: Remolacha
+
+Generando artículo en tiempo real para: Clásico Mundial: RD va contra Países Bajos este domingo (NACIONALES)
+-> Omitido: La IA detectó que es un tema duplicado en el historial reciente.
+
+--- Procesando nueva alerta (NACIONALES) ---
+Titular: Arrestan en Colombia a fugitivo dominicano vinculado a homicidio
+Fuente: Actualidad
+
+Generando artículo en tiempo real para: Arrestan en Colombia a fugitivo dominicano vinculado a homicidio (NACIONALES)
+-> Buscando imagen original...
+Buscando imagen real en: https://www.diariolibre.com/actualidad/sucesos/2026/03/07/ar...
+Encontrada imagen en la fuente: https://resources.diariolibre.com/images/2026/03/07/arrestan...
+Imagen original guardada exitosamente en data/articles/realtime_arrestan_en_colombia_a_fugitivo_dominicano_vincula.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 620
+Post 'Arresto de Fugitivo Dominicano en Colombia: Claves de la Captura por Homicidio' publicado con éxito. ID: 621
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (INTERNACIONALES) ---
+Titular: Cuba activa seguimiento consular para sus ciudadanos en once países de Medio Oriente ante la escalada bélica - Cubadebate
+Fuente: Cubadebate
+
+Generando artículo en tiempo real para: Cuba activa seguimiento consular para sus ciudadanos en once países de Medio Oriente ante la escalada bélica - Cubadebate (INTERNACIONALES)
+-> Buscando imagen original...
+URL decodificada: http://www.cubadebate.cu/noticias/2026/03/07/cuba-activa-seguimiento-consular-pa...
+Buscando imagen real en: http://www.cubadebate.cu/noticias/2026/03/07/cuba-activa-seg...
+Encontrada imagen en la fuente: http://media.cubadebate.cu/wp-content/uploads/2025/10/minrex...
+Imagen original guardada exitosamente en data/articles/realtime_cuba_activa_seguimiento_consular_para_sus_ciudadan.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 623
+Post 'Cuba Refuerza Protección Consular en Medio Oriente ante Escalada Bélica' publicado con éxito. ID: 624
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+Ciclo en tiempo real completado.
+Artículos publicados exitosamente: 8
+URLs cacheadas en memoria: 47 (+9 nuevas descartadas/procesadas)
+
+Esperando 5 minutos para el próximo escaneo...
+
+[2026-03-08 16:26:11] Iniciando escaneo en tiempo real de fuentes de noticias...
+Buscando noticias (DEPORTES) en: https://news.google.com/rss/search?q=Deportes&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (DEPORTES) en: https://news.google.com/rss/headlines/section/topic/SPORTS?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 158 artículos nuevos encontrados para DEPORTES
+Buscando noticias (ECONOMÍA) en: https://news.google.com/rss/search?q=Economia+Negocios&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (ECONOMÍA) en: https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 105 artículos nuevos encontrados para ECONOMÍA
+Buscando noticias (ENTRETENIMIENTO) en: https://news.google.com/rss/search?q=Entretenimiento+Espectaculos&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (ENTRETENIMIENTO) en: https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 123 artículos nuevos encontrados para ENTRETENIMIENTO
+Buscando noticias (POLÍTICA) en: https://news.google.com/rss/search?q=Politica&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (POLÍTICA) en: https://news.google.com/rss/search?q=Politica+Republica+Dominicana&hl=es-419&gl=DO&ceid=DO:es-419
+  -> 193 artículos nuevos encontrados para POLÍTICA
+Buscando noticias (SALUD) en: https://news.google.com/rss/search?q=Salud+Medicina&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (SALUD) en: https://news.google.com/rss/headlines/section/topic/HEALTH?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 99 artículos nuevos encontrados para SALUD
+Buscando noticias (TECNOLOGÍA) en: https://news.google.com/rss/search?q=Tecnologia&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (TECNOLOGÍA) en: https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 162 artículos nuevos encontrados para TECNOLOGÍA
+Buscando noticias (NACIONALES) en: https://www.diariolibre.com/rss/actualidad.xml
+Buscando noticias (NACIONALES) en: https://noticiassin.com/feed/
+Buscando noticias (NACIONALES) en: https://remolacha.net/feed/
+Buscando noticias (NACIONALES) en: https://deultimominuto.net/feed/
+  -> 93 artículos nuevos encontrados para NACIONALES
+Buscando noticias (INTERNACIONALES) en: https://news.google.com/rss/headlines/section/topic/WORLD?hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (INTERNACIONALES) en: https://news.google.com/rss?hl=es-419&gl=US&ceid=US:es-419
+  -> 67 artículos nuevos encontrados para INTERNACIONALES
+Total de noticias obtenidas en todas las categorías: 1000
+Encontradas 1000 noticias nuevas en total.
+
+--- Procesando nueva alerta (DEPORTES) ---
+Titular: ¿Qué falta para confirmar DT del Cali? 'Hay detalles, no se va a caer' - Futbolred
+Fuente: Futbolred
+
+Generando artículo en tiempo real para: ¿Qué falta para confirmar DT del Cali? 'Hay detalles, no se va a caer' - Futbolred (DEPORTES)
+-> Buscando imagen original...
+URL decodificada: https://www.futbolred.com/futbol-colombiano/liga-betplay/revelan-detalles-para-l...
+Buscando imagen real en: https://www.futbolred.com/futbol-colombiano/liga-betplay/rev...
+-> Omitido: No se pudo extraer la imagen original de la fuente. No se permiten posts sin foto.
+
+--- Procesando nueva alerta (DEPORTES) ---
+Titular: Fabrizio Romano: Destapan cinco secretos de su vida y hay indignación - www.laprensa.hn
+Fuente: www.laprensa.hn
+
+Generando artículo en tiempo real para: Fabrizio Romano: Destapan cinco secretos de su vida y hay indignación - www.laprensa.hn (DEPORTES)
+-> Buscando imagen original...
+URL decodificada: https://www.laprensa.hn/fotogalerias/deportes/fabrizio-romano-periodista-mercado...
+Buscando imagen real en: https://www.laprensa.hn/fotogalerias/deportes/fabrizio-roman...
+Encontrada imagen en la fuente: https://www.laprensa.hn/binrepository/1201x901/0c135/1200d63...
+Imagen original guardada exitosamente en data/articles/realtime_fabrizio_romano__destapan_cinco_secretos_de_su_vid.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 626
+Post 'Fabrizio Romano: Publicación de Detalles Personales Genera Debate en el Entorno Deportivo' publicado con éxito. ID: 627
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (ECONOMÍA) ---
+Titular: Bienvenidos en 2026 a la economía en forma de K: por qué la IA nos hará más productivos (y más desiguales) - EL PAÍS
+Fuente: EL PAÍS
+
+Generando artículo en tiempo real para: Bienvenidos en 2026 a la economía en forma de K: por qué la IA nos hará más productivos (y más desiguales) - EL PAÍS (ECONOMÍA)
+-> Buscando imagen original...
+URL decodificada: https://elpais.com/economia/negocios/2026-01-03/bienvenidos-en-2026-a-la-economi...
+Buscando imagen real en: https://elpais.com/economia/negocios/2026-01-03/bienvenidos-...
+Encontrada imagen en la fuente: https://imagenes.elpais.com/resizer/v2/OH66V65SWNET3C2CTKECE...
+Imagen original guardada exitosamente en data/articles/realtime_bienvenidos_en_2026_a_la_econom_a_en_forma_de_k__p.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 629
+Post 'La Economía en Forma de K en 2026: IA Impulsa Productividad y Desigualdad' publicado con éxito. ID: 630
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (ENTRETENIMIENTO) ---
+Titular: Estos son los espectáculos de Broadway que llegarán al Straz Center de Tampa en 2025-2026 - Centro Tampa Bay
+Fuente: Centro Tampa Bay
+
+Generando artículo en tiempo real para: Estos son los espectáculos de Broadway que llegarán al Straz Center de Tampa en 2025-2026 - Centro Tampa Bay (ENTRETENIMIENTO)
+-> Buscando imagen original...
+URL decodificada: https://www.centrotampabay.com/entretenimiento/estos-son-los-espect%C3%A1culos-d...
+Buscando imagen real en: https://www.centrotampabay.com/entretenimiento/estos-son-los...
+Encontrada imagen en la fuente: https://www.centrotampabay.com/downloads/8992/download/the-w...
+Imagen original guardada exitosamente en data/articles/realtime_estos_son_los_espect_culos_de_broadway_que_llegar_.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 632
+Post 'Straz Center Anuncia la Vibrante Temporada de Broadway 2025-2026 en Tampa' publicado con éxito. ID: 633
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (POLÍTICA) ---
+Titular: República Dominicana está entre los países que más financian a los partidos, con y sin elecciones - Diario Libre
+Fuente: Diario Libre
+
+Generando artículo en tiempo real para: República Dominicana está entre los países que más financian a los partidos, con y sin elecciones - Diario Libre (POLÍTICA)
+-> Buscando imagen original...
+URL decodificada: https://www.diariolibre.com/politica/partidos/2025/06/20/financiamiento-a-partid...
+Buscando imagen real en: https://www.diariolibre.com/politica/partidos/2025/06/20/fin...
+Encontrada imagen en la fuente: https://resources.diariolibre.com/images/2025/06/19/crop-w26...
+Imagen original guardada exitosamente en data/articles/realtime_rep_blica_dominicana_est__entre_los_pa_ses_que_m_s.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 635
+Post 'República Dominicana Destaca en Alta Financiación Política Continua' publicado con éxito. ID: 636
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (SALUD) ---
+Titular: La OMC aboga por cuidar la salud mental de las médicas como "inversión estratégica" para el sistema sanitario - Infosalus
+Fuente: Infosalus
+
+Generando artículo en tiempo real para: La OMC aboga por cuidar la salud mental de las médicas como "inversión estratégica" para el sistema sanitario - Infosalus (SALUD)
+-> Buscando imagen original...
+URL decodificada: https://www.infosalus.com/asistencia/noticia-omc-aboga-cuidar-salud-mental-medic...
+Buscando imagen real en: https://www.infosalus.com/asistencia/noticia-omc-aboga-cuida...
+Encontrada imagen en la fuente: https://img.europapress.es/fotoweb/fotonoticia_2026030513284...
+Imagen original guardada exitosamente en data/articles/realtime_la_omc_aboga_por_cuidar_la_salud_mental_de_las_m_d.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 638
+Post 'OMC Aboga por la Salud Mental de Médicas como Inversión Clave para el Sistema Sanitario' publicado con éxito. ID: 649
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (TECNOLOGÍA) ---
+Titular: Reportan explosión e incendio en depósitos de combustible del aeropuerto internacional de Kuwait tras ataque con drones iraníes - La Tercera
+Fuente: La Tercera
+
+Generando artículo en tiempo real para: Reportan explosión e incendio en depósitos de combustible del aeropuerto internacional de Kuwait tras ataque con drones iraníes - La Tercera (TECNOLOGÍA)
+-> Buscando imagen original...
+URL decodificada: https://www.latercera.com/mundo/noticia/reportan-explosion-e-incendio-en-deposit...
+Buscando imagen real en: https://www.latercera.com/mundo/noticia/reportan-explosion-e...
+Encontrada imagen en la fuente: https://www.latercera.com/resizer/v2/K53CLWFNBFDAHI3Y7S3KVLJ...
+Imagen original guardada exitosamente en data/articles/realtime_reportan_explosi_n_e_incendio_en_dep_sitos_de_comb.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 651
+Post 'Incidente en el Aeropuerto de Kuwait: Ataques con Drones Iraníes Generan Explosiones y Preocupación Regional' publicado con éxito. ID: 652
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (NACIONALES) ---
+Titular: República Dominicana aplasta 12-1 a Países Bajos; Soto define con cuadrangular
+Fuente: De Ultimo Minuto
+
+Generando artículo en tiempo real para: República Dominicana aplasta 12-1 a Países Bajos; Soto define con cuadrangular (NACIONALES)
+-> Omitido: La IA detectó que es un tema duplicado en el historial reciente.
+
+--- Procesando nueva alerta (NACIONALES) ---
+Titular: COE mantiene 3 provincias en alerta amarilla y 11 en verde
+Fuente: Remolacha
+
+Generando artículo en tiempo real para: COE mantiene 3 provincias en alerta amarilla y 11 en verde (NACIONALES)
+-> Buscando imagen original...
+Buscando imagen real en: https://remolacha.net/2026/03/coe-mantiene-3-provincias-en-a...
+Encontrada imagen en la fuente: https://remolacha.net/wp-content/uploads/2026/03/alerta-amar...
+Imagen original guardada exitosamente en data/articles/realtime_coe_mantiene_3_provincias_en_alerta_amarilla_y_11_.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 654
+Post 'COE Mantiene Alertas por Fenómenos Atmosféricos en República Dominicana' publicado con éxito. ID: 655
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (INTERNACIONALES) ---
+Titular: Trump destaca gestión de Bukele en cumbre latinoamericana - La Prensa Gráfica - La Prensa Gráfica
+Fuente: La Prensa Gráfica
+
+Generando artículo en tiempo real para: Trump destaca gestión de Bukele en cumbre latinoamericana - La Prensa Gráfica - La Prensa Gráfica (INTERNACIONALES)
+-> Buscando imagen original...
+URL decodificada: https://www.laprensagrafica.com/elsalvador/trump-destaca-gestion-de-bukele-en-cu...
+Buscando imagen real en: https://www.laprensagrafica.com/elsalvador/trump-destaca-ges...
+-> Omitido: No se pudo extraer la imagen original de la fuente. No se permiten posts sin foto.
+
+--- Procesando nueva alerta (INTERNACIONALES) ---
+Titular: Estados Unidos se prepara para la mayor crisis petrolera desde 1983, con un alza del 36% en el precio del crudo - Infobae
+Fuente: Infobae
+
+Generando artículo en tiempo real para: Estados Unidos se prepara para la mayor crisis petrolera desde 1983, con un alza del 36% en el precio del crudo - Infobae (INTERNACIONALES)
+-> Buscando imagen original...
+URL decodificada: https://www.infobae.com/estados-unidos/2026/03/07/estados-unidos-se-prepara-para...
+Buscando imagen real en: https://www.infobae.com/estados-unidos/2026/03/07/estados-un...
+Encontrada imagen en la fuente: https://www.infobae.com/resizer/v2/VSWFUOO7BNCFVA4TRMNW7NJLG...
+Imagen original guardada exitosamente en data/articles/realtime_estados_unidos_se_prepara_para_la_mayor_crisis_pet.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 657
+Post 'Crisis Energética en EE. UU.: Alza del 36% en el Precio del Crudo Anuncia la Mayor Crisis Petrolera desde 1983' publicado con éxito. ID: 658
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+Ciclo en tiempo real completado.
+Artículos publicados exitosamente: 8
+URLs cacheadas en memoria: 58 (+11 nuevas descartadas/procesadas)
+
+Esperando 5 minutos para el próximo escaneo...
+
+[2026-03-08 16:34:50] Iniciando escaneo en tiempo real de fuentes de noticias...
+Buscando noticias (DEPORTES) en: https://news.google.com/rss/search?q=Deportes&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (DEPORTES) en: https://news.google.com/rss/headlines/section/topic/SPORTS?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 156 artículos nuevos encontrados para DEPORTES
+Buscando noticias (ECONOMÍA) en: https://news.google.com/rss/search?q=Economia+Negocios&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (ECONOMÍA) en: https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 102 artículos nuevos encontrados para ECONOMÍA
+Buscando noticias (ENTRETENIMIENTO) en: https://news.google.com/rss/search?q=Entretenimiento+Espectaculos&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (ENTRETENIMIENTO) en: https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 122 artículos nuevos encontrados para ENTRETENIMIENTO
+Buscando noticias (POLÍTICA) en: https://news.google.com/rss/search?q=Politica&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (POLÍTICA) en: https://news.google.com/rss/search?q=Politica+Republica+Dominicana&hl=es-419&gl=DO&ceid=DO:es-419
+  -> 192 artículos nuevos encontrados para POLÍTICA
+Buscando noticias (SALUD) en: https://news.google.com/rss/search?q=Salud+Medicina&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (SALUD) en: https://news.google.com/rss/headlines/section/topic/HEALTH?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 98 artículos nuevos encontrados para SALUD
+Buscando noticias (TECNOLOGÍA) en: https://news.google.com/rss/search?q=Tecnologia&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (TECNOLOGÍA) en: https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 162 artículos nuevos encontrados para TECNOLOGÍA
+Buscando noticias (NACIONALES) en: https://www.diariolibre.com/rss/actualidad.xml
+Buscando noticias (NACIONALES) en: https://noticiassin.com/feed/
+Buscando noticias (NACIONALES) en: https://remolacha.net/feed/
+Buscando noticias (NACIONALES) en: https://deultimominuto.net/feed/
+  -> 92 artículos nuevos encontrados para NACIONALES
+Buscando noticias (INTERNACIONALES) en: https://news.google.com/rss/headlines/section/topic/WORLD?hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (INTERNACIONALES) en: https://news.google.com/rss?hl=es-419&gl=US&ceid=US:es-419
+  -> 64 artículos nuevos encontrados para INTERNACIONALES
+Total de noticias obtenidas en todas las categorías: 988
+Encontradas 988 noticias nuevas en total.
+
+--- Procesando nueva alerta (DEPORTES) ---
+Titular: Darderi eliminado en Indian Wells - ANSA Latina
+Fuente: ANSA Latina
+
+Generando artículo en tiempo real para: Darderi eliminado en Indian Wells - ANSA Latina (DEPORTES)
+-> Buscando imagen original...
+URL decodificada: https://www.ansalatina.com/americalatina/noticia/deportes/2026/03/08/darderi-eli...
+Buscando imagen real en: https://www.ansalatina.com/americalatina/noticia/deportes/20...
+Encontrada imagen en la fuente: https://www.ansa.it/webimages/img_1129x635/2026/2/15/c8902c2...
+Imagen original guardada exitosamente en data/articles/realtime_darderi_eliminado_en_indian_wells_-_ansa_latina.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 668
+Post 'Darderi Cierra su Camino en Indian Wells Tras Eliminación en el Masters 1000' publicado con éxito. ID: 669
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (ECONOMÍA) ---
+Titular: Comercios en Puebla y todo México se alistan para El Buen Fin 2025 - Municipios Puebla
+Fuente: Municipios Puebla
+
+Generando artículo en tiempo real para: Comercios en Puebla y todo México se alistan para El Buen Fin 2025 - Municipios Puebla (ECONOMÍA)
+-> Buscando imagen original...
+URL decodificada: https://m.municipiospuebla.mx/nota/economia-negocios/comercios-en-puebla-y-todo-...
+Buscando imagen real en: https://m.municipiospuebla.mx/nota/economia-negocios/comerci...
+Encontrada imagen en la fuente: https://nm25.municipiospuebla.mx/sites/default/files/2025-11...
+Imagen original guardada exitosamente en data/articles/realtime_comercios_en_puebla_y_todo_m_xico_se_alistan_para_.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 671
+Post 'El Buen Fin 2025: Comercios de Puebla y México Inician Preparativos para el Evento Económico del Año' publicado con éxito. ID: 672
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (ENTRETENIMIENTO) ---
+Titular: Lady Gaga da pistas sobre la fecha de su boda con Michael Polansky - Infobae
+Fuente: Infobae
+
+Generando artículo en tiempo real para: Lady Gaga da pistas sobre la fecha de su boda con Michael Polansky - Infobae (ENTRETENIMIENTO)
+-> Buscando imagen original...
+URL decodificada: https://www.infobae.com/entretenimiento/2026/03/07/lady-gaga-da-pistas-sobre-la-...
+Buscando imagen real en: https://www.infobae.com/entretenimiento/2026/03/07/lady-gaga...
+Encontrada imagen en la fuente: https://www.infobae.com/resizer/v2/DEC5THSWFVDA7PQXUFC5I5VOA...
+Imagen original guardada exitosamente en data/articles/realtime_lady_gaga_da_pistas_sobre_la_fecha_de_su_boda_con_.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 674
+Post 'Lady Gaga y Michael Polansky: Rumores de Boda Intensifican la Expectativa de los Fans' publicado con éxito. ID: 675
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (POLÍTICA) ---
+Titular: “La democracia puede funcionar sin partidos”, piensa el 42 % de los dominicanos - Diario Libre
+Fuente: Diario Libre
+
+Generando artículo en tiempo real para: “La democracia puede funcionar sin partidos”, piensa el 42 % de los dominicanos - Diario Libre (POLÍTICA)
+-> Buscando imagen original...
+URL decodificada: https://www.diariolibre.com/politica/partidos/2025/06/19/estabilidad-politica-y-...
+Buscando imagen real en: https://www.diariolibre.com/politica/partidos/2025/06/19/est...
+Encontrada imagen en la fuente: https://resources.diariolibre.com/images/2025/06/19/whatsapp...
+Imagen original guardada exitosamente en data/articles/realtime__la_democracia_puede_funcionar_sin_partidos___pien.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 677
+Post 'Percepción Dominicana: 42% Cuestiona la Necesidad de Partidos Políticos en la Democracia' publicado con éxito. ID: 678
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (SALUD) ---
+Titular: 8M: sin mujeres en la ciencia no hay salud - Médicos del Mundo
+Fuente: Médicos del Mundo
+
+Generando artículo en tiempo real para: 8M: sin mujeres en la ciencia no hay salud - Médicos del Mundo (SALUD)
+-> Buscando imagen original...
+URL decodificada: https://www.medicosdelmundo.org/blog/blog/8m-mujeres-estudios-cientificos...
+Buscando imagen real en: https://www.medicosdelmundo.org/blog/blog/8m-mujeres-estudio...
+Encontrada imagen en la fuente: https://www.medicosdelmundo.org/app/uploads/2026/03/photo_54...
+Imagen original guardada exitosamente en data/articles/realtime_8m__sin_mujeres_en_la_ciencia_no_hay_salud_-_m_dic.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 680
+Post 'Mujeres en la Ciencia: Un Pilar Fundamental para la Salud Global y el Bienestar Social en el 8M' publicado con éxito. ID: 681
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (TECNOLOGÍA) ---
+Titular: Hyundai Creta: Diseño futurista y tecnología avanzada - EL UNIVERSAL
+Fuente: EL UNIVERSAL
+
+Generando artículo en tiempo real para: Hyundai Creta: Diseño futurista y tecnología avanzada - EL UNIVERSAL (TECNOLOGÍA)
+-> Buscando imagen original...
+URL decodificada: http://www.eluniversal.com/estilo-de-vida/228273/hyundai-creta-diseno-futurista-...
+Buscando imagen real en: http://www.eluniversal.com/estilo-de-vida/228273/hyundai-cre...
+Encontrada imagen en la fuente: https://mmedia.eluniversal.com/20518/hyunday-194707.jpeg...
+Imagen original guardada exitosamente en data/articles/realtime_hyundai_creta__dise_o_futurista_y_tecnolog_a_avanz.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 683
+Post 'Hyundai Creta: Fusión de Diseño Vanguardista y Tecnología Avanzada en el Segmento SUV' publicado con éxito. ID: 684
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (NACIONALES) ---
+Titular: Estados Unidos recibió primer envío de oro venezolano
+Fuente: Remolacha
+
+Generando artículo en tiempo real para: Estados Unidos recibió primer envío de oro venezolano (NACIONALES)
+-> Buscando imagen original...
+Buscando imagen real en: https://remolacha.net/2026/03/oro-venezolano/...
+Encontrada imagen en la fuente: https://remolacha.net/wp-content/uploads/2026/03/oro-venezol...
+Imagen original guardada exitosamente en data/articles/realtime_estados_unidos_recibi__primer_env_o_de_oro_venezol.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 686
+Post 'Estados Unidos Recibe Primer Envío de Oro Venezolano: Un Hito en las Relaciones Geopolíticas' publicado con éxito. ID: 687
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (INTERNACIONALES) ---
+Titular: Un trístemente célebre asesino de niñas de Reino Unido muere tras un ataque en prisión - CNN en Español
+Fuente: CNN en Español
+
+Generando artículo en tiempo real para: Un trístemente célebre asesino de niñas de Reino Unido muere tras un ataque en prisión - CNN en Español (INTERNACIONALES)
+-> Buscando imagen original...
+URL decodificada: https://cnnespanol.cnn.com/2026/03/07/mundo/ian-huntley-muere-ap...
+Buscando imagen real en: https://cnnespanol.cnn.com/2026/03/07/mundo/ian-huntley-muer...
+Encontrada imagen en la fuente: https://media.cnn.com/api/v1/images/stellar/prod/asesinos-ni...
+Imagen original guardada exitosamente en data/articles/realtime_un_tr_stemente_c_lebre_asesino_de_ni_as_de_reino_u.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 689
+Post 'Muerte de Notorio Asesino de Niñas en Prisión del Reino Unido Tras Ataque' publicado con éxito. ID: 690
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+Ciclo en tiempo real completado.
+Artículos publicados exitosamente: 8
+URLs cacheadas en memoria: 66 (+8 nuevas descartadas/procesadas)
+
+Esperando 5 minutos para el próximo escaneo...
+
+[2026-03-08 16:43:10] Iniciando escaneo en tiempo real de fuentes de noticias...
+Buscando noticias (DEPORTES) en: https://news.google.com/rss/search?q=Deportes&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (DEPORTES) en: https://news.google.com/rss/headlines/section/topic/SPORTS?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 160 artículos nuevos encontrados para DEPORTES
+Buscando noticias (ECONOMÍA) en: https://news.google.com/rss/search?q=Economia+Negocios&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (ECONOMÍA) en: https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 101 artículos nuevos encontrados para ECONOMÍA
+Buscando noticias (ENTRETENIMIENTO) en: https://news.google.com/rss/search?q=Entretenimiento+Espectaculos&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (ENTRETENIMIENTO) en: https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 121 artículos nuevos encontrados para ENTRETENIMIENTO
+Buscando noticias (POLÍTICA) en: https://news.google.com/rss/search?q=Politica&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (POLÍTICA) en: https://news.google.com/rss/search?q=Politica+Republica+Dominicana&hl=es-419&gl=DO&ceid=DO:es-419
+  -> 191 artículos nuevos encontrados para POLÍTICA
+Buscando noticias (SALUD) en: https://news.google.com/rss/search?q=Salud+Medicina&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (SALUD) en: https://news.google.com/rss/headlines/section/topic/HEALTH?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 97 artículos nuevos encontrados para SALUD
+Buscando noticias (TECNOLOGÍA) en: https://news.google.com/rss/search?q=Tecnologia&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (TECNOLOGÍA) en: https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 161 artículos nuevos encontrados para TECNOLOGÍA
+Buscando noticias (NACIONALES) en: https://www.diariolibre.com/rss/actualidad.xml
+Buscando noticias (NACIONALES) en: https://noticiassin.com/feed/
+Buscando noticias (NACIONALES) en: https://remolacha.net/feed/
+Buscando noticias (NACIONALES) en: https://deultimominuto.net/feed/
+  -> 91 artículos nuevos encontrados para NACIONALES
+Buscando noticias (INTERNACIONALES) en: https://news.google.com/rss/headlines/section/topic/WORLD?hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (INTERNACIONALES) en: https://news.google.com/rss?hl=es-419&gl=US&ceid=US:es-419
+  -> 66 artículos nuevos encontrados para INTERNACIONALES
+Total de noticias obtenidas en todas las categorías: 988
+Encontradas 988 noticias nuevas en total.
+
+--- Procesando nueva alerta (DEPORTES) ---
+Titular: Cruz Azul golea al San Luis y se mantiene como líder general - ESPN Deportes
+Fuente: ESPN Deportes
+
+Generando artículo en tiempo real para: Cruz Azul golea al San Luis y se mantiene como líder general - ESPN Deportes (DEPORTES)
+-> Buscando imagen original...
+URL decodificada: https://espndeportes.espn.com/futbol/mexico/nota/_/id/16404768/cruz-azul-san-lui...
+Buscando imagen real en: https://espndeportes.espn.com/futbol/mexico/nota/_/id/164047...
+Encontrada imagen en la fuente: https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0308...
+Imagen original guardada exitosamente en data/articles/realtime_cruz_azul_golea_al_san_luis_y_se_mantiene_como_l_d.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 695
+Post 'Cruz Azul Afianza Liderato General Tras Contundente Victoria Ante San Luis' publicado con éxito. ID: 696
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (ECONOMÍA) ---
+Titular: Redes de seguridad económica ante el cambio tecnológico - EL PAÍS
+Fuente: EL PAÍS
+
+Generando artículo en tiempo real para: Redes de seguridad económica ante el cambio tecnológico - EL PAÍS (ECONOMÍA)
+-> Buscando imagen original...
+URL decodificada: https://elpais.com/economia/negocios/2025-09-28/redes-de-seguridad-economica-ant...
+Buscando imagen real en: https://elpais.com/economia/negocios/2025-09-28/redes-de-seg...
+Encontrada imagen en la fuente: https://imagenes.elpais.com/resizer/v2/3FM37GMYLFHWFFWIYDQNI...
+Imagen original guardada exitosamente en data/articles/realtime_redes_de_seguridad_econ_mica_ante_el_cambio_tecnol.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 698
+Post 'La imperiosa necesidad de redes de seguridad económica ante la transformación tecnológica' publicado con éxito. ID: 699
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (ENTRETENIMIENTO) ---
+Titular: 10 de mayo: conciertos gratuitos y actividades que puedes hacer con mamá en CDMX este Día de las Madres - Infobae
+Fuente: Infobae
+
+Generando artículo en tiempo real para: 10 de mayo: conciertos gratuitos y actividades que puedes hacer con mamá en CDMX este Día de las Madres - Infobae (ENTRETENIMIENTO)
+-> Buscando imagen original...
+URL decodificada: https://www.infobae.com/mexico/2025/05/06/10-de-mayo-conciertos-gratuitos-y-acti...
+Buscando imagen real en: https://www.infobae.com/mexico/2025/05/06/10-de-mayo-concier...
+Encontrada imagen en la fuente: https://www.infobae.com/resizer/v2/W4B2CBRZBJFQTGLEKKXG5KU5O...
+Imagen original guardada exitosamente en data/articles/realtime_10_de_mayo__conciertos_gratuitos_y_actividades_que.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 701
+Post 'Día de las Madres CDMX: Conciertos Gratuitos y Actividades Especiales el 10 de Mayo' publicado con éxito. ID: 702
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (POLÍTICA) ---
+Titular: El racismo como política de estado - Página|12
+Fuente: Página|12
+
+Generando artículo en tiempo real para: El racismo como política de estado - Página|12 (POLÍTICA)
+-> Omitido: La IA detectó que es un tema duplicado en el historial reciente.
+
+--- Procesando nueva alerta (POLÍTICA) ---
+Titular: El Salvador y República Dominicana refuerzan cooperación política y diplomática - Infobae
+Fuente: Infobae
+
+Generando artículo en tiempo real para: El Salvador y República Dominicana refuerzan cooperación política y diplomática - Infobae (POLÍTICA)
+-> Buscando imagen original...
+URL decodificada: https://www.infobae.com/el-salvador/2026/02/15/el-salvador-y-republica-dominican...
+Buscando imagen real en: https://www.infobae.com/el-salvador/2026/02/15/el-salvador-y...
+Encontrada imagen en la fuente: https://www.infobae.com/resizer/v2/R6J347E3E5C4XGJCRWAZY5S4A...
+Imagen original guardada exitosamente en data/articles/realtime_el_salvador_y_rep_blica_dominicana_refuerzan_coope.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 704
+Post 'Fortalecimiento de la Cooperación: El Salvador y República Dominicana Profundizan Relaciones' publicado con éxito. ID: 705
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (SALUD) ---
+Titular: Regionales | El Precongreso de Salud de la Región Sanitaria VIII llega a Santa Clara del Mar - cazador de noticias
+Fuente: cazador de noticias
+
+Generando artículo en tiempo real para: Regionales | El Precongreso de Salud de la Región Sanitaria VIII llega a Santa Clara del Mar - cazador de noticias (SALUD)
+-> Buscando imagen original...
+URL decodificada: https://www.cazadordenoticias.com.ar/nota/00116894/el-precongreso-de-salud-de-la...
+Buscando imagen real en: https://www.cazadordenoticias.com.ar/nota/00116894/el-precon...
+Encontrada imagen en la fuente: http://www.cazadordenoticias.com.ar/grafica/fotos/00077500/0...
+Imagen original guardada exitosamente en data/articles/realtime_regionales___el_precongreso_de_salud_de_la_regi_n_.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 707
+Post 'Precongreso Regional de Salud: Santa Clara del Mar Foco del Debate Sanitario' publicado con éxito. ID: 708
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (TECNOLOGÍA) ---
+Titular: 5 grandes movimientos de analistas en IA: Comprar Samsung en caída - Investing.com España
+Fuente: Investing.com España
+
+Generando artículo en tiempo real para: 5 grandes movimientos de analistas en IA: Comprar Samsung en caída - Investing.com España (TECNOLOGÍA)
+-> Buscando imagen original...
+URL decodificada: https://es.investing.com/news/stock-market-news/5-grandes-movimientos-de-analist...
+Buscando imagen real en: https://es.investing.com/news/stock-market-news/5-grandes-mo...
+-> Omitido: No se pudo extraer la imagen original de la fuente. No se permiten posts sin foto.
+
+--- Procesando nueva alerta (TECNOLOGÍA) ---
+Titular: Cómo es el Honor Robot Phone, el celular que promete revolucionar la industria de los smartphones - La Tercera
+Fuente: La Tercera
+
+Generando artículo en tiempo real para: Cómo es el Honor Robot Phone, el celular que promete revolucionar la industria de los smartphones - La Tercera (TECNOLOGÍA)
+-> Buscando imagen original...
+URL decodificada: https://www.latercera.com/tecnologia/noticia/como-es-el-honor-robot-phone-el-cel...
+Buscando imagen real en: https://www.latercera.com/tecnologia/noticia/como-es-el-hono...
+Encontrada imagen en la fuente: https://www.latercera.com/resizer/v2/IDZTRJG47VBZ7DWHJT2JQWF...
+Imagen original guardada exitosamente en data/articles/realtime_c_mo_es_el_honor_robot_phone__el_celular_que_prome.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 710
+Post 'Honor Presenta su Robot Phone: ¿El Futuro de la Telefonía Móvil?' publicado con éxito. ID: 711
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (NACIONALES) ---
+Titular: Cerrarán la avenida Venezuela por desfile cultural municipal 2026
+Fuente: Actualidad
+
+Generando artículo en tiempo real para: Cerrarán la avenida Venezuela por desfile cultural municipal 2026 (NACIONALES)
+-> Buscando imagen original...
+Buscando imagen real en: https://www.diariolibre.com/actualidad/ciudad/2026/03/06/cer...
+Encontrada imagen en la fuente: https://resources.diariolibre.com/images/2026/03/06/cierre-d...
+Imagen original guardada exitosamente en data/articles/realtime_cerrar_n_la_avenida_venezuela_por_desfile_cultural.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 713
+Post 'Cierre de Avenida Venezuela por Desfile Cultural Municipal 2026: Detalles y Alternativas Viales' publicado con éxito. ID: 714
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (INTERNACIONALES) ---
+Titular: Guerra de EE.UU. e Israel con Irán y ataques en Medio Oriente, en vivo: última hora, noticias, reacciones - CNN en Español
+Fuente: CNN en Español
+
+Generando artículo en tiempo real para: Guerra de EE.UU. e Israel con Irán y ataques en Medio Oriente, en vivo: última hora, noticias, reacciones - CNN en Español (INTERNACIONALES)
+-> Omitido: La IA detectó que es un tema duplicado en el historial reciente.
+
+--- Procesando nueva alerta (INTERNACIONALES) ---
+Titular: El dólar cumple nueve días en su máximo histórico en Cuba y el euro sigue liderando el mercado informal - CiberCuba
+Fuente: CiberCuba
+
+Generando artículo en tiempo real para: El dólar cumple nueve días en su máximo histórico en Cuba y el euro sigue liderando el mercado informal - CiberCuba (INTERNACIONALES)
+-> Buscando imagen original...
+URL decodificada: https://www.cibercuba.com/noticias/2026-03-07-u1-e207888-s27061-nid322432-dolar-...
+Buscando imagen real en: https://www.cibercuba.com/noticias/2026-03-07-u1-e207888-s27...
+Encontrada imagen en la fuente: https://cdn0.celebritax.com/sites/default/files/styles/water...
+Imagen original guardada exitosamente en data/articles/realtime_el_d_lar_cumple_nueve_d_as_en_su_m_ximo_hist_rico_.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 716
+Post 'Crisis Cambiaria en Cuba: Dólar Alcanza Máximo Histórico y Euro Domina Mercado Informal' publicado con éxito. ID: 717
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+Ciclo en tiempo real completado.
+Artículos publicados exitosamente: 8
+URLs cacheadas en memoria: 77 (+11 nuevas descartadas/procesadas)
+
+Esperando 5 minutos para el próximo escaneo...
+
+[2026-03-08 16:51:29] Iniciando escaneo en tiempo real de fuentes de noticias...
+Buscando noticias (DEPORTES) en: https://news.google.com/rss/search?q=Deportes&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (DEPORTES) en: https://news.google.com/rss/headlines/section/topic/SPORTS?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 155 artículos nuevos encontrados para DEPORTES
+Buscando noticias (ECONOMÍA) en: https://news.google.com/rss/search?q=Economia+Negocios&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (ECONOMÍA) en: https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 102 artículos nuevos encontrados para ECONOMÍA
+Buscando noticias (ENTRETENIMIENTO) en: https://news.google.com/rss/search?q=Entretenimiento+Espectaculos&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (ENTRETENIMIENTO) en: https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 121 artículos nuevos encontrados para ENTRETENIMIENTO
+Buscando noticias (POLÍTICA) en: https://news.google.com/rss/search?q=Politica&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (POLÍTICA) en: https://news.google.com/rss/search?q=Politica+Republica+Dominicana&hl=es-419&gl=DO&ceid=DO:es-419
+  -> 189 artículos nuevos encontrados para POLÍTICA
+Buscando noticias (SALUD) en: https://news.google.com/rss/search?q=Salud+Medicina&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (SALUD) en: https://news.google.com/rss/headlines/section/topic/HEALTH?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 95 artículos nuevos encontrados para SALUD
+Buscando noticias (TECNOLOGÍA) en: https://news.google.com/rss/search?q=Tecnologia&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (TECNOLOGÍA) en: https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 159 artículos nuevos encontrados para TECNOLOGÍA
+Buscando noticias (NACIONALES) en: https://www.diariolibre.com/rss/actualidad.xml
+Buscando noticias (NACIONALES) en: https://noticiassin.com/feed/
+Buscando noticias (NACIONALES) en: https://remolacha.net/feed/
+Buscando noticias (NACIONALES) en: https://deultimominuto.net/feed/
+  -> 90 artículos nuevos encontrados para NACIONALES
+Buscando noticias (INTERNACIONALES) en: https://news.google.com/rss/headlines/section/topic/WORLD?hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (INTERNACIONALES) en: https://news.google.com/rss?hl=es-419&gl=US&ceid=US:es-419
+  -> 63 artículos nuevos encontrados para INTERNACIONALES
+Total de noticias obtenidas en todas las categorías: 974
+Encontradas 974 noticias nuevas en total.
+
+--- Procesando nueva alerta (DEPORTES) ---
+Titular: Southampton sorprende al Fulham de la Liga Premier y avanza a cuartos de la FA Cup - Telemundo Delmarva
+Fuente: Telemundo Delmarva
+
+Generando artículo en tiempo real para: Southampton sorprende al Fulham de la Liga Premier y avanza a cuartos de la FA Cup - Telemundo Delmarva (DEPORTES)
+-> Buscando imagen original...
+URL decodificada: https://www.telemundodelmarva.com/deportes/southampton-sorprende-al-fulham-de-la...
+Buscando imagen real en: https://www.telemundodelmarva.com/deportes/southampton-sorpr...
+-> Omitido: No se pudo extraer la imagen original de la fuente. No se permiten posts sin foto.
+
+--- Procesando nueva alerta (DEPORTES) ---
+Titular: El Getafe se come al Betis - EL PAÍS
+Fuente: EL PAÍS
+
+Generando artículo en tiempo real para: El Getafe se come al Betis - EL PAÍS (DEPORTES)
+-> Buscando imagen original...
+URL decodificada: https://elpais.com/deportes/futbol/2026-03-08/el-getafe-se-come-al-betis.html...
+Buscando imagen real en: https://elpais.com/deportes/futbol/2026-03-08/el-getafe-se-c...
+Encontrada imagen en la fuente: https://imagenes.elpais.com/resizer/v2/BDQPGHD44RK6BPIHRWSY7...
+Imagen original guardada exitosamente en data/articles/realtime_el_getafe_se_come_al_betis_-_el_pa_s.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 719
+Post 'Getafe Arrolla Al Betis: Victoria Contundente en Duelo Clave de La Liga' publicado con éxito. ID: 720
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (ECONOMÍA) ---
+Titular: Industriales y comerciantes advierten por la caída de la actividad y alertan por cierres y pérdida de emple... - Rosario3
+Fuente: Rosario3
+
+Generando artículo en tiempo real para: Industriales y comerciantes advierten por la caída de la actividad y alertan por cierres y pérdida de emple... - Rosario3 (ECONOMÍA)
+-> Buscando imagen original...
+URL decodificada: https://www.rosario3.com/-economia-negocios-agro-/industriales-y-comerciantes-ad...
+Buscando imagen real en: https://www.rosario3.com/-economia-negocios-agro-/industrial...
+Encontrada imagen en la fuente: https://www.rosario3.com/__export/1772475958449/sites/rosari...
+Imagen original guardada exitosamente en data/articles/realtime_industriales_y_comerciantes_advierten_por_la_ca_da.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 722
+Post 'Industriales y Comerciantes Alertan por Caída de Actividad, Cierres y Riesgo de Empleo' publicado con éxito. ID: 723
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (ENTRETENIMIENTO) ---
+Titular: Muere Corey Parker, actor de “Will & Grace” y “Viernes 13” - Primera Hora
+Fuente: Primera Hora
+
+Generando artículo en tiempo real para: Muere Corey Parker, actor de “Will & Grace” y “Viernes 13” - Primera Hora (ENTRETENIMIENTO)
+-> Buscando imagen original...
+URL decodificada: https://www.primerahora.com/entretenimiento/farandula/notas/muere-corey-parker-a...
+Buscando imagen real en: https://www.primerahora.com/entretenimiento/farandula/notas/...
+Encontrada imagen en la fuente: https://www.primerahora.com/resizer/v2/SNJDLJ4KNNAPLFTE3O7IS...
+Imagen original guardada exitosamente en data/articles/realtime_muere_corey_parker__actor_de__will___grace__y__vie.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 725
+Post 'Fallece Corey Parker, Actor de "Will & Grace" y "Viernes 13", Deja Legado en Hollywood' publicado con éxito. ID: 726
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (POLÍTICA) ---
+Titular: Político dominicano advierte influencia criminal en política - InSight Crime
+Fuente: InSight Crime
+
+Generando artículo en tiempo real para: Político dominicano advierte influencia criminal en política - InSight Crime (POLÍTICA)
+-> Buscando imagen original...
+URL decodificada: https://insightcrime.org/es/noticias/noticias-del-dia/politico-republica-dominic...
+Buscando imagen real en: https://insightcrime.org/es/noticias/noticias-del-dia/politi...
+Encontrada imagen en la fuente: https://i0.wp.com/insightcrime.org/wp-content/uploads/2016/0...
+Imagen original guardada exitosamente en data/articles/realtime_pol_tico_dominicano_advierte_influencia_criminal_e.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 728
+Post 'Alerta en República Dominicana: Político Denuncia Infiltración Criminal en la Política Nacional' publicado con éxito. ID: 729
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (SALUD) ---
+Titular: Designan nuevo director y subdirector en el Hospital Marcelino Vélez Santana - Presidencia de la República Dominicana
+Fuente: Presidencia de la República Dominicana
+
+Generando artículo en tiempo real para: Designan nuevo director y subdirector en el Hospital Marcelino Vélez Santana - Presidencia de la República Dominicana (SALUD)
+-> Buscando imagen original...
+URL decodificada: https://presidencia.gob.do/noticias/designan-nuevo-director-y-subdirector-en-el-...
+Buscando imagen real en: https://presidencia.gob.do/noticias/designan-nuevo-director-...
+Encontrada imagen en la fuente: https://presidencia.gob.do/sites/default/files/news/2026-03/...
+Imagen original guardada exitosamente en data/articles/realtime_designan_nuevo_director_y_subdirector_en_el_hospit.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 731
+Post 'Nuevas Designaciones Liderarán el Hospital Marcelino Vélez Santana en República Dominicana' publicado con éxito. ID: 732
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (TECNOLOGÍA) ---
+Titular: Lotus estrena su tecnología híbrida de alto desempeño - Autocosmos
+Fuente: Autocosmos
+
+Generando artículo en tiempo real para: Lotus estrena su tecnología híbrida de alto desempeño - Autocosmos (TECNOLOGÍA)
+-> Buscando imagen original...
+URL decodificada: https://noticias.autocosmos.com.mx/2026/03/08/lotus-estrena-su-tecnologia-hibrid...
+Buscando imagen real en: https://noticias.autocosmos.com.mx/2026/03/08/lotus-estrena-...
+Encontrada imagen en la fuente: https://acnews.blob.core.windows.net/imgnews/large/NAZ_183d5...
+Imagen original guardada exitosamente en data/articles/realtime_lotus_estrena_su_tecnolog_a_h_brida_de_alto_desemp.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 734
+Post 'Lotus Revela Innovadora Tecnología Híbrida de Alto Desempeño' publicado con éxito. ID: 735
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (NACIONALES) ---
+Titular: Libertad pura y simple a tipo que duró 15 años prófugo por muerte de adolescente
+Fuente: Remolacha
+
+Generando artículo en tiempo real para: Libertad pura y simple a tipo que duró 15 años prófugo por muerte de adolescente (NACIONALES)
+-> Buscando imagen original...
+Buscando imagen real en: https://remolacha.net/2026/03/ignacio-ney-diaz-2/...
+Encontrada imagen en la fuente: https://remolacha.net/wp-content/uploads/2026/03/ignacio-ney...
+Imagen original guardada exitosamente en data/articles/realtime_libertad_pura_y_simple_a_tipo_que_dur__15_a_os_pr_.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 737
+Post 'Controversia Judicial: Prófugo de 15 Años Recibe Libertad Pura y Simple por Muerte de Adolescente' publicado con éxito. ID: 738
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (INTERNACIONALES) ---
+Titular: FOTOS: Ya no se usarán más; los 100 nombres de huracanes retirados - Primera Hora
+Fuente: Primera Hora
+
+Generando artículo en tiempo real para: FOTOS: Ya no se usarán más; los 100 nombres de huracanes retirados - Primera Hora (INTERNACIONALES)
+-> Buscando imagen original...
+URL decodificada: https://www.primerahora.com/noticias/ciencia-tecnologia/fotogalerias/fotos-ya-no...
+Buscando imagen real en: https://www.primerahora.com/noticias/ciencia-tecnologia/foto...
+Encontrada imagen en la fuente: https://www.primerahora.com/pf/api/v3/content/fetch/image-re...
+Imagen original guardada exitosamente en data/articles/realtime_fotos__ya_no_se_usar_n_m_s__los_100_nombres_de_hur.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 740
+Post 'La OMM Retira 100 Nombres de Huracanes por su Impacto Devastador' publicado con éxito. ID: 741
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+Ciclo en tiempo real completado.
+Artículos publicados exitosamente: 8
+URLs cacheadas en memoria: 86 (+9 nuevas descartadas/procesadas)
+
+Esperando 5 minutos para el próximo escaneo...
+
+[2026-03-08 16:59:54] Iniciando escaneo en tiempo real de fuentes de noticias...
+Buscando noticias (DEPORTES) en: https://news.google.com/rss/search?q=Deportes&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (DEPORTES) en: https://news.google.com/rss/headlines/section/topic/SPORTS?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 153 artículos nuevos encontrados para DEPORTES
+Buscando noticias (ECONOMÍA) en: https://news.google.com/rss/search?q=Economia+Negocios&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (ECONOMÍA) en: https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 99 artículos nuevos encontrados para ECONOMÍA
+Buscando noticias (ENTRETENIMIENTO) en: https://news.google.com/rss/search?q=Entretenimiento+Espectaculos&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (ENTRETENIMIENTO) en: https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 120 artículos nuevos encontrados para ENTRETENIMIENTO
+Buscando noticias (POLÍTICA) en: https://news.google.com/rss/search?q=Politica&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (POLÍTICA) en: https://news.google.com/rss/search?q=Politica+Republica+Dominicana&hl=es-419&gl=DO&ceid=DO:es-419
+  -> 188 artículos nuevos encontrados para POLÍTICA
+Buscando noticias (SALUD) en: https://news.google.com/rss/search?q=Salud+Medicina&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (SALUD) en: https://news.google.com/rss/headlines/section/topic/HEALTH?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 94 artículos nuevos encontrados para SALUD
+Buscando noticias (TECNOLOGÍA) en: https://news.google.com/rss/search?q=Tecnologia&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (TECNOLOGÍA) en: https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 159 artículos nuevos encontrados para TECNOLOGÍA
+Buscando noticias (NACIONALES) en: https://www.diariolibre.com/rss/actualidad.xml
+Buscando noticias (NACIONALES) en: https://noticiassin.com/feed/
+Buscando noticias (NACIONALES) en: https://remolacha.net/feed/
+Buscando noticias (NACIONALES) en: https://deultimominuto.net/feed/
+  -> 89 artículos nuevos encontrados para NACIONALES
+Buscando noticias (INTERNACIONALES) en: https://news.google.com/rss/headlines/section/topic/WORLD?hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (INTERNACIONALES) en: https://news.google.com/rss?hl=es-419&gl=US&ceid=US:es-419
+  -> 63 artículos nuevos encontrados para INTERNACIONALES
+Total de noticias obtenidas en todas las categorías: 965
+Encontradas 965 noticias nuevas en total.
+
+--- Procesando nueva alerta (DEPORTES) ---
+Titular: Werder Bremen vence 4-1 a Union Berlin y sale de la zona de descenso de la Bundesliga - LancasterOnline
+Fuente: LancasterOnline
+
+Generando artículo en tiempo real para: Werder Bremen vence 4-1 a Union Berlin y sale de la zona de descenso de la Bundesliga - LancasterOnline (DEPORTES)
+-> Buscando imagen original...
+URL decodificada: https://lancasteronline.com/lavoz/deportes/werder-bremen-vence-4-1-a-union-berli...
+Buscando imagen real en: https://lancasteronline.com/lavoz/deportes/werder-bremen-ven...
+-> Omitido: No se pudo extraer la imagen original de la fuente. No se permiten posts sin foto.
+
+--- Procesando nueva alerta (DEPORTES) ---
+Titular: FOX Deportes transmitió el juego Colombia vs. Cuba por el Clásico Mundial de Béisbol 2026 en EE.UU. - El Comercio Perú
+Fuente: El Comercio Perú
+
+Generando artículo en tiempo real para: FOX Deportes transmitió el juego Colombia vs. Cuba por el Clásico Mundial de Béisbol 2026 en EE.UU. - El Comercio Perú (DEPORTES)
+-> Buscando imagen original...
+URL decodificada: https://elcomercio.pe/mag/usa/en-vivo-us/fox-deportes-en-vivo-como-ver-juego-de-...
+Buscando imagen real en: https://elcomercio.pe/mag/usa/en-vivo-us/fox-deportes-en-viv...
+Encontrada imagen en la fuente: https://elcomercio.pe/resizer/v2/B34RCLCSVBFU7LHAYDMKFFKFYA....
+Imagen original guardada exitosamente en data/articles/realtime_fox_deportes_transmiti__el_juego_colombia_vs__cuba.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 743
+Post 'FOX Deportes Transmite Histórico Enfrentamiento entre Colombia y Cuba en el Clásico Mundial de Béisbol 2026' publicado con éxito. ID: 744
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (ECONOMÍA) ---
+Titular: Del like al negocio: la nueva economía de los creadores de contenido - La Nación
+Fuente: La Nación
+
+Generando artículo en tiempo real para: Del like al negocio: la nueva economía de los creadores de contenido - La Nación (ECONOMÍA)
+-> Buscando imagen original...
+URL decodificada: https://www.lanacion.com.ar/economia/negocios/del-like-al-negocio-la-nueva-econo...
+Buscando imagen real en: https://www.lanacion.com.ar/economia/negocios/del-like-al-ne...
+Encontrada imagen en la fuente: https://resizer.glanacion.com/resizer/v2/despues-de-agotar-o...
+Imagen original guardada exitosamente en data/articles/realtime_del_like_al_negocio__la_nueva_econom_a_de_los_crea.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 746
+Post 'La Economía del Contenido: Cómo los Creadores Transforman Likes en Negocios Rentables' publicado con éxito. ID: 747
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (ENTRETENIMIENTO) ---
+Titular: Fin de semana LGBTQ+ en CDMX, conoce la agenda de eventos del 27 al 29 de junio - Infobae
+Fuente: Infobae
+
+Generando artículo en tiempo real para: Fin de semana LGBTQ+ en CDMX, conoce la agenda de eventos del 27 al 29 de junio - Infobae (ENTRETENIMIENTO)
+-> Buscando imagen original...
+URL decodificada: https://www.infobae.com/mexico/2025/06/26/fin-de-semana-lgbtq-en-cdmx-conoce-la-...
+Buscando imagen real en: https://www.infobae.com/mexico/2025/06/26/fin-de-semana-lgbt...
+Encontrada imagen en la fuente: https://www.infobae.com/resizer/v2/CU3GH2TQJRFYBIVNNXM44YKZD...
+Imagen original guardada exitosamente en data/articles/realtime_fin_de_semana_lgbtq__en_cdmx__conoce_la_agenda_de_.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 749
+Post 'Agenda Completa: Fin de Semana LGBTQ+ en CDMX (27-29 de Junio)' publicado con éxito. ID: 750
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (POLÍTICA) ---
+Titular: España y República Dominicana refuerzan sus lazos tras celebrar su I Diálogo Político - Ministerio de Asuntos Exteriores, Unión Europea y Cooperación
+Fuente: Ministerio de Asuntos Exteriores, Unión Europea y Cooperación
+
+Generando artículo en tiempo real para: España y República Dominicana refuerzan sus lazos tras celebrar su I Diálogo Político - Ministerio de Asuntos Exteriores, Unión Europea y Cooperación (POLÍTICA)
+-> Buscando imagen original...
+URL decodificada: https://www.exteriores.gob.es/es/Comunicacion/Noticias/Paginas/Noticias/20221119...
+Buscando imagen real en: https://www.exteriores.gob.es/es/Comunicacion/Noticias/Pagin...
+-> Omitido: No se pudo extraer la imagen original de la fuente. No se permiten posts sin foto.
+
+--- Procesando nueva alerta (POLÍTICA) ---
+Titular: Presidente Abinader resalta valor democrático de la reforma constitucional que limita la reelección - Presidencia de la República Dominicana
+Fuente: Presidencia de la República Dominicana
+
+Generando artículo en tiempo real para: Presidente Abinader resalta valor democrático de la reforma constitucional que limita la reelección - Presidencia de la República Dominicana (POLÍTICA)
+-> Buscando imagen original...
+URL decodificada: https://presidencia.gob.do/noticias/presidente-abinader-resalta-valor-democratic...
+Buscando imagen real en: https://presidencia.gob.do/noticias/presidente-abinader-resa...
+Encontrada imagen en la fuente: https://presidencia.gob.do/sites/default/files/news/2025-10/...
+Imagen original guardada exitosamente en data/articles/realtime_presidente_abinader_resalta_valor_democr_tico_de_l.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 752
+Post 'Abinader Destaca el Valor Democrático de la Reforma Constitucional sobre la Reelección' publicado con éxito. ID: 753
+Some characters could not be decoded, and were replaced with REPLACEMENT CHARACTER.
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (SALUD) ---
+Titular: Las altas tasas de ansiedad y depresión en adultos con discapacidades intelectuales revelan brechas en la atención en salud mental - consalud.es
+Fuente: consalud.es
+
+Generando artículo en tiempo real para: Las altas tasas de ansiedad y depresión en adultos con discapacidades intelectuales revelan brechas en la atención en salud mental - consalud.es (SALUD)
+-> Buscando imagen original...
+URL decodificada: https://www.consalud.es/pacientes/las-altas-tasas-de-ansiedad-y-depresion-en-adu...
+Buscando imagen real en: https://www.consalud.es/pacientes/las-altas-tasas-de-ansieda...
+Encontrada imagen en la fuente: https://doihojqqs770p.cloudfront.net/articulos/articulos-186...
+Imagen original guardada exitosamente en data/articles/realtime_las_altas_tasas_de_ansiedad_y_depresi_n_en_adultos.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 755
+Post 'Ansiedad y Depresión en Adultos con Discapacidad Intelectual: Brechas Críticas en la Atención de Salud Mental' publicado con éxito. ID: 756
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (TECNOLOGÍA) ---
+Titular: El truco para liberar 7 GB de espacio en tu móvil que nadie conoce: hasta hace que Android vaya más rápido - Hipertextual
+Fuente: Hipertextual
+
+Generando artículo en tiempo real para: El truco para liberar 7 GB de espacio en tu móvil que nadie conoce: hasta hace que Android vaya más rápido - Hipertextual (TECNOLOGÍA)
+-> Buscando imagen original...
+URL decodificada: https://hipertextual.com/mobile/el-truco-para-liberar-7-gb-de-espacio-en-tu-movi...
+Buscando imagen real en: https://hipertextual.com/mobile/el-truco-para-liberar-7-gb-d...
+Encontrada imagen en la fuente: https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2...
+Imagen original guardada exitosamente en data/articles/realtime_el_truco_para_liberar_7_gb_de_espacio_en_tu_m_vil_.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 758
+Post 'Optimización Android: Libera 7 GB y Acelera tu Móvil con un Truco Desconocido' publicado con éxito. ID: 759
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (NACIONALES) ---
+Titular: Incautan 700 paquetes de cocaína en contenedor de uvas
+Fuente: Remolacha
+
+Generando artículo en tiempo real para: Incautan 700 paquetes de cocaína en contenedor de uvas (NACIONALES)
+-> Omitido: La IA detectó que es un tema duplicado en el historial reciente.
+
+--- Procesando nueva alerta (NACIONALES) ---
+Titular: Se inicia la construcción de Centro de Corrección en El Seibo
+Fuente: Actualidad
+
+Generando artículo en tiempo real para: Se inicia la construcción de Centro de Corrección en El Seibo (NACIONALES)
+-> Buscando imagen original...
+Buscando imagen real en: https://www.diariolibre.com/actualidad/nacional/2026/03/06/s...
+Encontrada imagen en la fuente: https://resources.diariolibre.com/images/2026/03/06/centro-d...
+Imagen original guardada exitosamente en data/articles/realtime_se_inicia_la_construcci_n_de_centro_de_correcci_n_.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 761
+Post 'Inicio de Construcción de Moderno Centro de Corrección en El Seibo Impulsa Reforma Penitenciaria' publicado con éxito. ID: 762
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (INTERNACIONALES) ---
+Titular: ¿Cómo funcionan los sistemas antimisiles actuales? - Euronews.com
+Fuente: Euronews.com
+
+Generando artículo en tiempo real para: ¿Cómo funcionan los sistemas antimisiles actuales? - Euronews.com (INTERNACIONALES)
+-> Buscando imagen original...
+URL decodificada: https://es.euronews.com/2026/03/07/asi-funcionan-los-sistemas-antimisiles-que-pr...
+Buscando imagen real en: https://es.euronews.com/2026/03/07/asi-funcionan-los-sistema...
+-> Omitido: No se pudo extraer la imagen original de la fuente. No se permiten posts sin foto.
+
+--- Procesando nueva alerta (INTERNACIONALES) ---
+Titular: La caída de Lupe Zevallos y el fin de una era de impunidad - El Comercio Perú
+Fuente: El Comercio Perú
+
+Generando artículo en tiempo real para: La caída de Lupe Zevallos y el fin de una era de impunidad - El Comercio Perú (INTERNACIONALES)
+-> Buscando imagen original...
+URL decodificada: https://elcomercio.pe/archivo-elcomercio/lupe-zevallos-aerocontinente-empresa-ae...
+Buscando imagen real en: https://elcomercio.pe/archivo-elcomercio/lupe-zevallos-aeroc...
+Encontrada imagen en la fuente: https://elcomercio.pe/resizer/v2/NGXVWZZ23FGOXBYJHM4DM6E2IU....
+Imagen original guardada exitosamente en data/articles/realtime_la_ca_da_de_lupe_zevallos_y_el_fin_de_una_era_de_i.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 764
+Post 'La Caída de Lupe Zevallos: ¿Un Hito en la Lucha contra la Impunidad en Perú?' publicado con éxito. ID: 765
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+Ciclo en tiempo real completado.
+Artículos publicados exitosamente: 8
+URLs cacheadas en memoria: 98 (+12 nuevas descartadas/procesadas)
+
+Esperando 5 minutos para el próximo escaneo...
+
+[2026-03-08 17:09:04] Iniciando escaneo en tiempo real de fuentes de noticias...
+Buscando noticias (DEPORTES) en: https://news.google.com/rss/search?q=Deportes&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (DEPORTES) en: https://news.google.com/rss/headlines/section/topic/SPORTS?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 154 artículos nuevos encontrados para DEPORTES
+Buscando noticias (ECONOMÍA) en: https://news.google.com/rss/search?q=Economia+Negocios&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (ECONOMÍA) en: https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 98 artículos nuevos encontrados para ECONOMÍA
+Buscando noticias (ENTRETENIMIENTO) en: https://news.google.com/rss/search?q=Entretenimiento+Espectaculos&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (ENTRETENIMIENTO) en: https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 118 artículos nuevos encontrados para ENTRETENIMIENTO
+Buscando noticias (POLÍTICA) en: https://news.google.com/rss/search?q=Politica&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (POLÍTICA) en: https://news.google.com/rss/search?q=Politica+Republica+Dominicana&hl=es-419&gl=DO&ceid=DO:es-419
+  -> 186 artículos nuevos encontrados para POLÍTICA
+Buscando noticias (SALUD) en: https://news.google.com/rss/search?q=Salud+Medicina&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (SALUD) en: https://news.google.com/rss/headlines/section/topic/HEALTH?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 93 artículos nuevos encontrados para SALUD
+Buscando noticias (TECNOLOGÍA) en: https://news.google.com/rss/search?q=Tecnologia&hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (TECNOLOGÍA) en: https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=es-419&gl=DO&ceid=DO:es-419
+  -> 158 artículos nuevos encontrados para TECNOLOGÍA
+Buscando noticias (NACIONALES) en: https://www.diariolibre.com/rss/actualidad.xml
+Buscando noticias (NACIONALES) en: https://noticiassin.com/feed/
+Buscando noticias (NACIONALES) en: https://remolacha.net/feed/
+Buscando noticias (NACIONALES) en: https://deultimominuto.net/feed/
+  -> 88 artículos nuevos encontrados para NACIONALES
+Buscando noticias (INTERNACIONALES) en: https://news.google.com/rss/headlines/section/topic/WORLD?hl=es-419&gl=DO&ceid=DO:es-419
+Buscando noticias (INTERNACIONALES) en: https://news.google.com/rss?hl=es-419&gl=US&ceid=US:es-419
+  -> 62 artículos nuevos encontrados para INTERNACIONALES
+Total de noticias obtenidas en todas las categorías: 957
+Encontradas 957 noticias nuevas en total.
+
+--- Procesando nueva alerta (DEPORTES) ---
+Titular: Clásico Mundial: Willson Contreras considera que Luis Arráez no tiene el valor que merece - Meridiano.net
+Fuente: Meridiano.net
+
+Generando artículo en tiempo real para: Clásico Mundial: Willson Contreras considera que Luis Arráez no tiene el valor que merece - Meridiano.net (DEPORTES)
+-> Buscando imagen original...
+URL decodificada: https://meridiano.net/beisbol/clasico-mundial/clasico-mundial-willson-contreras-...
+Buscando imagen real en: https://meridiano.net/beisbol/clasico-mundial/clasico-mundia...
+Encontrada imagen en la fuente: https://pxcdn.meridiano.net/032026/1772854162041.jpg?&cw=120...
+Imagen original guardada exitosamente en data/articles/realtime_cl_sico_mundial__willson_contreras_considera_que_l.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 767
+Post 'Clásico Mundial Béisbol: Willson Contreras Destaca el Valor Subestimado de Luis Arráez' publicado con éxito. ID: 768
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (ECONOMÍA) ---
+Titular: La economía que más crece... pese a todo. En qué ha cambiado el modelo español en 17 años - EL PAÍS
+Fuente: EL PAÍS
+
+Generando artículo en tiempo real para: La economía que más crece... pese a todo. En qué ha cambiado el modelo español en 17 años - EL PAÍS (ECONOMÍA)
+-> Buscando imagen original...
+URL decodificada: https://elpais.com/economia/negocios/2025-12-06/vendra-otra-crisis-y-nos-encontr...
+Buscando imagen real en: https://elpais.com/economia/negocios/2025-12-06/vendra-otra-...
+Encontrada imagen en la fuente: https://imagenes.elpais.com/resizer/v2/DDXU3PO3EJAR5PX2W53AH...
+Imagen original guardada exitosamente en data/articles/realtime_la_econom_a_que_m_s_crece____pese_a_todo__en_qu__h.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 770
+Post 'Crecimiento Económico en España: Claves de su Resiliencia y Transformación en 17 Años' publicado con éxito. ID: 771
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (ENTRETENIMIENTO) ---
+Titular: ¿Telecom o entretenimiento? Antel defiende su incursión en los espectáculos - El Debate - Uruguay
+Fuente: El Debate - Uruguay
+
+Generando artículo en tiempo real para: ¿Telecom o entretenimiento? Antel defiende su incursión en los espectáculos - El Debate - Uruguay (ENTRETENIMIENTO)
+-> Buscando imagen original...
+URL decodificada: https://www.debate.com.uy/actualidad/Telecom-o-entretenimiento-Antel-defiende-su...
+Buscando imagen real en: https://www.debate.com.uy/actualidad/Telecom-o-entretenimien...
+-> Omitido: No se pudo extraer la imagen original de la fuente. No se permiten posts sin foto.
+
+--- Procesando nueva alerta (ENTRETENIMIENTO) ---
+Titular: Costarelli presentó una agenda de invierno recargada de cultura, arte y diversión - Godoy Cruz - Municipalidad
+Fuente: Godoy Cruz - Municipalidad
+
+Generando artículo en tiempo real para: Costarelli presentó una agenda de invierno recargada de cultura, arte y diversión - Godoy Cruz - Municipalidad (ENTRETENIMIENTO)
+-> Buscando imagen original...
+URL decodificada: https://www.godoycruz.gob.ar/costarelli-presento-una-agenda-invierno-recargada-c...
+Buscando imagen real en: https://www.godoycruz.gob.ar/costarelli-presento-una-agenda-...
+Encontrada imagen en la fuente: https://www.godoycruz.gob.ar/wp-content/uploads/2025/07/vaca...
+Imagen original guardada exitosamente en data/articles/realtime_costarelli_present__una_agenda_de_invierno_recarga.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 773
+Post 'Godoy Cruz Lanza Agenda de Invierno Recargada de Cultura, Arte y Diversión' publicado con éxito. ID: 774
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (POLÍTICA) ---
+Titular: Legalidad internacional, ‘realpolitik’ y astucia política - EL PAÍS
+Fuente: EL PAÍS
+
+Generando artículo en tiempo real para: Legalidad internacional, ‘realpolitik’ y astucia política - EL PAÍS (POLÍTICA)
+-> Buscando imagen original...
+URL decodificada: https://elpais.com/opinion/2026-03-08/legalidad-internacional-realpolitik-y-astu...
+Buscando imagen real en: https://elpais.com/opinion/2026-03-08/legalidad-internaciona...
+Encontrada imagen en la fuente: https://imagenes.elpais.com/resizer/v2/BBD3TKNZ25BHFGAH4X4MT...
+Imagen original guardada exitosamente en data/articles/realtime_legalidad_internacional___realpolitik__y_astucia_p.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 776
+Post 'La Compleja Interacción entre Legalidad Internacional, Realpolitik y Astucia Política en la Escena Global' publicado con éxito. ID: 777
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (SALUD) ---
+Titular: Talus Foot Doctors: startup médica que escala en salud - Ecosistema Startup
+Fuente: Ecosistema Startup
+
+Generando artículo en tiempo real para: Talus Foot Doctors: startup médica que escala en salud - Ecosistema Startup (SALUD)
+-> Buscando imagen original...
+URL decodificada: https://ecosistemastartup.com/talus-foot-doctors-startup-medica-que-escala-en-sa...
+Buscando imagen real en: https://ecosistemastartup.com/talus-foot-doctors-startup-med...
+Encontrada imagen en la fuente: https://ecosistemastartup.com/wp-content/uploads/2026/03/tal...
+Imagen original guardada exitosamente en data/articles/realtime_talus_foot_doctors__startup_m_dica_que_escala_en_s.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 779
+Post 'Talus Foot Doctors: Innovación y Expansión en Salud Podológica' publicado con éxito. ID: 780
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (TECNOLOGÍA) ---
+Titular: La línea entre móviles, tablet y portátiles está más cerca que nunca. Pero nadie se atreve con la... - Xataka Móvil
+Fuente: Xataka Móvil
+
+Generando artículo en tiempo real para: La línea entre móviles, tablet y portátiles está más cerca que nunca. Pero nadie se atreve con la... - Xataka Móvil (TECNOLOGÍA)
+-> Buscando imagen original...
+URL decodificada: https://www.xatakamovil.com/mercado/linea-moviles-tablet-portatiles-esta-cerca-q...
+Buscando imagen real en: https://www.xatakamovil.com/mercado/linea-moviles-tablet-por...
+Encontrada imagen en la fuente: https://i.blogs.es/4f4c69/convergencia-smartphone-pc/840_560...
+Imagen original guardada exitosamente en data/articles/realtime_la_l_nea_entre_m_viles__tablet_y_port_tiles_est__m.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 782
+Post 'La Convergencia de Dispositivos Móviles y la Búsqueda de la Próxima Revolución Tecnológica' publicado con éxito. ID: 783
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (NACIONALES) ---
+Titular: Regidor habría abusado de su nieta durante cuatro años
+Fuente: Remolacha
+
+Generando artículo en tiempo real para: Regidor habría abusado de su nieta durante cuatro años (NACIONALES)
+-> Omitido: La IA detectó que es un tema duplicado en el historial reciente.
+
+--- Procesando nueva alerta (NACIONALES) ---
+Titular: Sanz Lovatón anuncia ofensiva contra el comercio ilícito
+Fuente: Remolacha
+
+Generando artículo en tiempo real para: Sanz Lovatón anuncia ofensiva contra el comercio ilícito (NACIONALES)
+-> Omitido: La IA detectó que es un tema duplicado en el historial reciente.
+
+--- Procesando nueva alerta (NACIONALES) ---
+Titular: Hoy es Día Nacional del Bombero
+Fuente: Remolacha
+
+Generando artículo en tiempo real para: Hoy es Día Nacional del Bombero (NACIONALES)
+-> Buscando imagen original...
+Buscando imagen real en: https://remolacha.net/2026/03/hoy-es-dia-nacional-del-bomber...
+Encontrada imagen en la fuente: https://remolacha.net/wp-content/uploads/2026/03/hoy-es-dia-...
+Imagen original guardada exitosamente en data/articles/realtime_hoy_es_d_a_nacional_del_bombero.jpg
+-> Subiendo a WordPress...
+Imagen subida exitosamente con ID: 785
+Post 'Día Nacional del Bombero: Reconocimiento a Héroes de la Seguridad Ciudadana' publicado con éxito. ID: 786
+-> ¡ÉXITO! Artículo publicado en tiempo real. ID: True
+
+--- Procesando nueva alerta (INTERNACIONALES) ---
+Titular: El constante acoso sexual lleva a estas tortugas hembra a lanzarse de acantilados - diario.mx
+Fuente: diario.mx
+
+Generando artículo en tiempo real para: El constante acoso sexual lleva a estas tortugas hembra a lanzarse de acantilados - diario.mx (INTERNACIONALES)
+-> Buscando imagen original...
